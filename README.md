@@ -158,9 +158,41 @@ The documentation covers sequence preparation, ortholog or marker selection, ali
 
 ## 06. Orthology and Gene Family Analysis
 
-This module focuses on comparative analysis of predicted protein sets and identification of orthologous groups.
+This module focuses on orthology identification,
+comparative gene-family analysis, and comparative
+genome organization in Bipolaris species.
 
-It documents genome and protein dataset preparation, orthology inference, gene-family classification, comparative analysis, and supporting outputs.
+### OrthoVenn3
+
+The OrthoVenn3 component documents project-specific
+computational modifications and reproducible workflows
+for comparative analysis of 29 Bipolaris sorokiniana
+genome assemblies, including nine newly sequenced isolates.
+
+The component includes:
+
+- Orthologous cluster analysis.
+- Core, accessory and genome-specific clusters.
+- Scalable UpSet visualization.
+- Protein interaction and cluster relationship analysis.
+- MCScanX collinearity analysis.
+- All-genome and representative-isolate macrosynteny.
+- Microsynteny visualization.
+- Single-copy ortholog phylogenetic reconstruction.
+- Python and R publication plotting scripts.
+- Frontend and backend computational modifications.
+
+### OrthoFinder
+
+The independent OrthoFinder computational workflow
+will be added subsequently.
+
+**Module documentation:**
+[Orthology and Gene Family Analysis](06_Orthology_and_Gene_Family_Analysis/README.md)
+
+**OrthoVenn3 documentation:**
+[OrthoVenn3](06_Orthology_and_Gene_Family_Analysis/OrthoVenn3/README.md)
+
 
 ## 07. CAFE5 Gene Family Evolution
 
