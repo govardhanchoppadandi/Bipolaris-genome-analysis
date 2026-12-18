@@ -185,3 +185,17 @@ Verify before editing: `sha256sum -c SHA256SUMS`.
 
 Snapshot UTC: 20261218_142244Z. The generator copied existing results only. No biological
 analysis, plotting, Git commit, or push was performed.
+
+
+## CAFE5 gene-family expansion and contraction
+
+The downstream CAFE5 workflow includes membership auditing,
+relative ultrametric tree construction, family filtering,
+birth-death model fitting, ancestral reconstruction,
+multiple-testing correction and publication plotting.
+
+The analysis evaluated 9,081 families across 28 modeled taxa
+from 29 labelled proteomes. All 54 incoming branches were
+validated, and 522 families met the BH-adjusted threshold of 0.05.
+
+Detailed documentation: [CAFE5](CAFE5/README.md).

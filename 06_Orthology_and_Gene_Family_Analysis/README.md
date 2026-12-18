@@ -88,9 +88,10 @@ Detailed documentation: [OrthoFinder](OrthoFinder/README.md)
 
 ## Gene-family evolution
 
-CAFE5 gene-family evolutionary modelling is maintained
-as a separate analysis module and is not included in
-the current OrthoVenn3 code collection.
+CAFE5 gene-family evolutionary modeling is maintained within
+the OrthoFinder module, independently of OrthoVenn3.
+
+Detailed documentation: [CAFE5](OrthoFinder/CAFE5/README.md).
 
 ## Software attribution
 
