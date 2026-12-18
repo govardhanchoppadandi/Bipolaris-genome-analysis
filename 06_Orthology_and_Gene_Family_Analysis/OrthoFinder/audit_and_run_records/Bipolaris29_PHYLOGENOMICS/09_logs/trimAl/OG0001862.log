@@ -1,0 +1,5 @@
+Command: /home/govardhan/conda/envs/bipolaris_trimal/bin/trimal -in /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/02_alignments/OG0001862.fa -out /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/03_trimmed_alignments/OG0001862.trim.tmp -automated1 -fasta
+
+WARNING: Removing sequence 'Bipsor_ND90Pr' composed only by gaps
+WARNING: Removing sequence 'Bipsor_ND90Pr.ref' composed only by gaps
+

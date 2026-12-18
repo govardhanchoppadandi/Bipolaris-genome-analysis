@@ -1,0 +1,13 @@
+BIPOLARIS 29 - CHUNK 15 COMPLETE
+Taxa: 29
+Full dataset orthogroups: 4997
+Full dataset sites: 2449502
+QC-filtered orthogroups: 4763
+QC-filtered sites: 2392065
+Unique excluded orthogroups: 234
+FASTA validation: PASS
+PHYLIP validation: PASS
+Partition coordinate validation: PASS
+Final validation: PASS
+Completed: 2026-12-02 15:27:36.519671
+Original trimmed alignments unchanged.

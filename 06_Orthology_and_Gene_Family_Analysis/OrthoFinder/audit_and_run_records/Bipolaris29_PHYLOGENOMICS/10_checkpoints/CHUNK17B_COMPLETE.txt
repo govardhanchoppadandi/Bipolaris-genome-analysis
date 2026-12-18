@@ -1,0 +1,13 @@
+BIPOLARIS 29 - CHUNK 17B COMPLETE
+Starting trees: 1 parsimony tree
+Model: LG+G4
+Threads: 4
+Workers: 1
+Seed: 12345
+Best tree: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/02_ML_Full/Bipolaris29_ML_Run01.raxml.bestTree
+Execution log: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/02_ML_Full/Bipolaris29_ML_Run01.raxml.log
+Best tree SHA256:
+d203847fc0e768c0defad11afbc7159a4ddae88eec7c4720c18a489ce2111f98  /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/02_ML_Full/Bipolaris29_ML_Run01.raxml.bestTree
+Search execution: PASS
+Independent tree validation: PENDING
+Completed: Wed Dec  2 15:50:51 UTC 2026

@@ -1,0 +1,1 @@
+796a6a35683e752e288ce01a24e8c11d725ff790357912f1c50c0612e1a0b786  /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/05_gene_trees/Validated_Gene_Trees.nwk

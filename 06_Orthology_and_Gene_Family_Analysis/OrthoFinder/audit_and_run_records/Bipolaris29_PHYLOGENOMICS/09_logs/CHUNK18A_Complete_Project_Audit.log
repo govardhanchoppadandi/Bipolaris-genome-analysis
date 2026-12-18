@@ -1,0 +1,389 @@
+==========================================
+CHUNK 18A: COMPLETE PROJECT STATUS AUDIT
+==========================================
+Sat Dec  5 15:36:51 UTC 2026
+
+===== 1. SYSTEM RESOURCES =====
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       1.1Gi       9.3Gi       1.5Mi       1.4Gi        10Gi
+Swap:           24Gi       606Mi        23Gi
+4
+Filesystem      Size  Used Avail Use% Mounted on
+D:\             479G  373G  107G  78% /mnt/d
+/dev/sdd       1007G  302G  655G  32% /
+
+===== 2. RUNNING ANALYSES =====
+1408 tmux new -s orthofinder
+
+===== 3. FAST PHYLOGENOMICS STATUS =====
+FAST PHYLOGENOMICS COMPLETE
+Model: WAG+FC+I+R3
+Taxa: 28
+Orthogroups: 4997
+Effective sites: 2449500
+Conventional bootstrap trees: 100
+FBP: PASS
+TBE: PASS
+EBG: PASS
+SH-aLRT replicates: 1000
+SH-aLRT: PASS
+Convergence: see report
+Completed: Sat Dec  5 15:28:11 UTC 2026
+
+===== 4. BOOTSTRAP CONVERGENCE =====
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 05-Dec-2026 15:13:28 as follows:
+
+raxml-ng --bsconverge --bs-trees /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/11_FAST_PHYLOGENOMICS/01_bootstraps/Recovered_Bootstraps.nwk --bs-cutoff 0.03 --threads 4 --seed 900001 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/11_FAST_PHYLOGENOMICS/02_convergence/Bipolaris_Convergence
+
+Analysis options:
+  run mode: A posteriori bootstrap convergence test
+  start tree(s): 
+  random seed: 900001
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+Reading bootstrap trees from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/11_FAST_PHYLOGENOMICS/01_bootstraps/Recovered_Bootstraps.nwk
+Loaded 100 trees with 28 taxa.
+
+Performing bootstrap convergence assessment using autoMRE stop_criterion
+
+ # trees        avg WRF       avg WRF in %       # perms: wrf <= 3.00 %     converged?  
+      50         25.759              2.061                          911        NO
+     100         41.435              1.657                          908        NO
+Bootstopping test did not converge after 100 trees
+
+
+Execution log saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/11_FAST_PHYLOGENOMICS/02_convergence/Bipolaris_Convergence.raxml.log
+
+Analysis started: 05-Dec-2026 15:13:28 / finished: 05-Dec-2026 15:13:28
+
+Elapsed time: 0.076 seconds
+
+
+===== 5. ADAPTIVE ML RANKING =====
+Run	LogLikelihood	BIC	Runtime_seconds	Tree_SHA256	Model_SHA256	Rank	Delta_LogLikelihood
+04	-10178480.32795	20358093.433275	1355.259	d4ed937ebb0a503b0e0da542a97e39eb07e77a378047c0647cee0659a90c0fba	44c54eeeab079e0fbb8574e664bcec6f6a6ab0388f63945ea1f84243a412bcc1	1	0.0
+01	-10178540.268613	20358213.314601	1770.55	2a74bd4cf0e3deab3138e931fa416c133d918451282e4c96cfc515be39de4f63	159765322e73bde8389f465957d6553ed80e7364d7ef1fe3df9b0fed360cdf99	2	59.9406629987061
+02	-10178836.970232	20358806.717839	1671.22	c516ffc2098d8cc10a2879b0f8ecd6cba2639823cd79b289015a343d1b466346	d3466f019cd6ffed83af0ff55386557a9a4c05427966fce0a62424feeff51807	3	356.64228199981153
+03	-10179088.547233	20359309.871841	1359.467	173bcddff93c92995af7d4075965f2eba315898ff2f43d06090f120247d187ca	f2289ad34952fedc5ecb1cb8f020cc35b263c93a36e3330e3af20d173f0d9ce5	4	608.2192829996347
+
+===== 6. ML TOPOLOGY COMPARISON =====
+Run	01	02	03	04
+01	0	6	6	0
+02	6	0	12	6
+03	6	12	0	6
+04	0	6	6	0
+
+===== 7. QC SENSITIVITY STATUS =====
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/03_QC_sensitivity/Bipolaris28_QC_ML.raxml.bestTree: OK
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 04-Dec-2026 09:13:06 as follows:
+
+raxml-ng --rfdist --tree /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/03_QC_sensitivity/Full_vs_QC_Trees.nwk --nofiles
+
+Analysis options:
+  run mode: RF distance computation
+  start tree(s): user
+  random seed: 1796375586
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (auto)
+
+Reading input trees from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/03_QC_sensitivity/Full_vs_QC_Trees.nwk
+Loaded 2 trees with 28 taxa.
+
+Average absolute RF distance in this tree set: 0.000000
+Average relative RF distance in this tree set: 0.000000
+Number of unique topologies in this tree set: 1
+
+Analysis started: 04-Dec-2026 09:13:06 / finished: 04-Dec-2026 09:13:06
+
+Elapsed time: 0.020 seconds
+
+
+===== 8. FINAL PHYLOGENETIC FILES =====
+total 140K
+-rwxrwxrwx 1 govardhan govardhan  893 Dec  4 07:59 Bipolaris28_Best_ML.nwk
+-rwxrwxrwx 1 govardhan govardhan  100 Dec  4 07:59 Bipolaris28_Best_Model.txt
+-rwxrwxrwx 1 govardhan govardhan 2.0K Dec  5 15:13 Bipolaris_Convergence.raxml.log
+-rwxrwxrwx 1 govardhan govardhan  949 Dec  5 15:22 Bipolaris_EBG.raxml.supportEBG
+-rwxrwxrwx 1 govardhan govardhan  956 Dec  5 15:13 Bipolaris_FBP.raxml.support
+-rwxrwxrwx 1 govardhan govardhan  966 Dec  5 15:28 Bipolaris_SH.raxml.supportSH
+-rwxrwxrwx 1 govardhan govardhan 1.1K Dec  5 15:13 Bipolaris_TBE.raxml.supportTBE
+-rwxrwxrwx 1 govardhan govardhan 110K Dec  5 15:13 Conventional_Bootstrap_Trees.nwk
+-rwxrwxrwx 1 govardhan govardhan  771 Dec  5 15:28 SHA256_Manifest.tsv
+
+===== 9. FINAL FILE CHECKSUM VALIDATION =====
+PASS: Bipolaris28_Best_ML.nwk
+PASS: Bipolaris28_Best_Model.txt
+PASS: Bipolaris_Convergence.raxml.log
+PASS: Bipolaris_EBG.raxml.supportEBG
+PASS: Bipolaris_FBP.raxml.support
+PASS: Bipolaris_SH.raxml.supportSH
+PASS: Bipolaris_TBE.raxml.supportTBE
+PASS: Conventional_Bootstrap_Trees.nwk
+
+===== 10. ORIGINAL ORTHOFINDER DIRECTORIES =====
+
+Directory: Comparative_Genomics_Statistics
+Files: 9
+236K	/mnt/d/Bipolaris_genomes/ORTHOFINDER/OrthoFinder_29genomes_chunked_2026/OrthoFinder_Fresh_Run/Results_Dec02/Comparative_Genomics_Statistics
+
+Directory: Gene_Duplication_Events
+Files: 2
+1.6M	/mnt/d/Bipolaris_genomes/ORTHOFINDER/OrthoFinder_29genomes_chunked_2026/OrthoFinder_Fresh_Run/Results_Dec02/Gene_Duplication_Events
+
+Directory: MultipleSequenceAlignments
+Files: 13413
+205M	/mnt/d/Bipolaris_genomes/ORTHOFINDER/OrthoFinder_29genomes_chunked_2026/OrthoFinder_Fresh_Run/Results_Dec02/MultipleSequenceAlignments
+
+Directory: Orthogroup_Sequences
+Files: 16779
+174M	/mnt/d/Bipolaris_genomes/ORTHOFINDER/OrthoFinder_29genomes_chunked_2026/OrthoFinder_Fresh_Run/Results_Dec02/Orthogroup_Sequences
+
+Directory: Orthogroups
+Files: 5
+7.1M	/mnt/d/Bipolaris_genomes/ORTHOFINDER/OrthoFinder_29genomes_chunked_2026/OrthoFinder_Fresh_Run/Results_Dec02/Orthogroups
+
+Directory: Orthologues
+Files: 841
+532M	/mnt/d/Bipolaris_genomes/ORTHOFINDER/OrthoFinder_29genomes_chunked_2026/OrthoFinder_Fresh_Run/Results_Dec02/Orthologues
+
+Directory: Phylogenetic_Hierarchical_Orthogroups
+Files: 27
+32M	/mnt/d/Bipolaris_genomes/ORTHOFINDER/OrthoFinder_29genomes_chunked_2026/OrthoFinder_Fresh_Run/Results_Dec02/Phylogenetic_Hierarchical_Orthogroups
+
+Directory: Phylogenetically_Misplaced_Genes
+Files: 17
+0	/mnt/d/Bipolaris_genomes/ORTHOFINDER/OrthoFinder_29genomes_chunked_2026/OrthoFinder_Fresh_Run/Results_Dec02/Phylogenetically_Misplaced_Genes
+
+Directory: Putative_Xenologs
+Files: 29
+0	/mnt/d/Bipolaris_genomes/ORTHOFINDER/OrthoFinder_29genomes_chunked_2026/OrthoFinder_Fresh_Run/Results_Dec02/Putative_Xenologs
+
+Directory: Resolved_Gene_Trees
+Files: 1
+8.7M	/mnt/d/Bipolaris_genomes/ORTHOFINDER/OrthoFinder_29genomes_chunked_2026/OrthoFinder_Fresh_Run/Results_Dec02/Resolved_Gene_Trees
+
+Directory: Single_Copy_Orthologue_Sequences
+Files: 5000
+84M	/mnt/d/Bipolaris_genomes/ORTHOFINDER/OrthoFinder_29genomes_chunked_2026/OrthoFinder_Fresh_Run/Results_Dec02/Single_Copy_Orthologue_Sequences
+
+Directory: Species_Tree
+Files: 35
+184K	/mnt/d/Bipolaris_genomes/ORTHOFINDER/OrthoFinder_29genomes_chunked_2026/OrthoFinder_Fresh_Run/Results_Dec02/Species_Tree
+
+Directory: WorkingDirectory
+Files: 37825
+1.9G	/mnt/d/Bipolaris_genomes/ORTHOFINDER/OrthoFinder_29genomes_chunked_2026/OrthoFinder_Fresh_Run/Results_Dec02/WorkingDirectory
+
+===== 11. ORTHOFINDER OVERALL STATISTICS =====
+Number of species	29
+Number of genes	308532
+Number of genes in orthogroups	305529
+Number of unassigned genes	3003
+Percentage of genes in orthogroups	99.0
+Percentage of unassigned genes	1.0
+Number of orthogroups	13879
+Number of species-specific orthogroups	58
+Number of genes in species-specific orthogroups	168
+Percentage of genes in species-specific orthogroups	0.1
+Mean orthogroup size	22.0
+Median orthogroup size	28.0
+G50 (assigned genes)	29
+G50 (all genes)	29
+O50 (assigned genes)	5039
+O50 (all genes)	5112
+Number of orthogroups with all species present	6305
+Number of single-copy orthogroups	5000
+Date	2026-12-02
+Orthogroups file	Orthogroups.tsv
+Unassigned genes file	Orthogroups_UnassignedGenes.tsv
+Per-species statistics	Statistics_PerSpecies.tsv
+Overall statistics	Statistics_Overall.tsv
+Orthogroups shared between species	Orthogroups_SpeciesOverlaps.tsv
+
+Average number of genes per-species in orthogroup	Number of orthogroups	Percentage of orthogroups	Number of genes	Percentage of genes
+<1	7157	51.6	103936	34.0
+'1	6698	48.3	198929	65.1
+'2	13	0.1	884	0.3
+'3	4	0.0	376	0.1
+'4	2	0.0	267	0.1
+'5	1	0.0	164	0.1
+'6	1	0.0	195	0.1
+'7	2	0.0	436	0.1
+'8	0	0.0	0	0.0
+'9	0	0.0	0	0.0
+'10	0	0.0	0	0.0
+11-15	1	0.0	342	0.1
+16-20	0	0.0	0	0.0
+21-50	0	0.0	0	0.0
+51-100	0	0.0	0	0.0
+101-150	0	0.0	0	0.0
+151-200	0	0.0	0	0.0
+201-500	0	0.0	0	0.0
+501-1000	0	0.0	0	0.0
+'1001+	0	0.0	0	0.0
+
+Number of species in orthogroup	Number of orthogroups
+1	58
+2	1688
+3	749
+4	294
+5	158
+6	136
+7	123
+8	116
+9	129
+10	112
+11	130
+12	123
+13	61
+14	55
+15	42
+16	40
+17	51
+18	53
+19	68
+20	79
+21	71
+22	62
+23	76
+24	134
+25	184
+26	338
+27	734
+28	1710
+29	6305
+
+===== 12. ORTHOGROUP FILES =====
+total 7.1M
+-rwxrwxrwx 1 govardhan govardhan 970K Dec  2 11:50 Orthogroups.GeneCount.tsv
+-rwxrwxrwx 1 govardhan govardhan 3.0M Dec  2 11:50 Orthogroups.tsv
+-rwxrwxrwx 1 govardhan govardhan 3.0M Dec  2 11:50 Orthogroups.txt
+-rwxrwxrwx 1 govardhan govardhan  49K Dec  2 12:14 Orthogroups_SingleCopyOrthologues.txt
+-rwxrwxrwx 1 govardhan govardhan 142K Dec  2 11:50 Orthogroups_UnassignedGenes.tsv
+
+===== 13. HIERARCHICAL ORTHOGROUPS =====
+total 32M
+-rwxrwxrwx 1 govardhan govardhan 1.3M Dec  2 12:13 N1.tsv
+-rwxrwxrwx 1 govardhan govardhan 721K Dec  2 12:13 N10.tsv
+-rwxrwxrwx 1 govardhan govardhan 739K Dec  2 12:13 N11.tsv
+-rwxrwxrwx 1 govardhan govardhan 2.2M Dec  2 12:13 N12.tsv
+-rwxrwxrwx 1 govardhan govardhan 721K Dec  2 12:13 N13.tsv
+-rwxrwxrwx 1 govardhan govardhan 713K Dec  2 12:13 N14.tsv
+-rwxrwxrwx 1 govardhan govardhan 2.1M Dec  2 12:13 N15.tsv
+-rwxrwxrwx 1 govardhan govardhan 2.1M Dec  2 12:13 N16.tsv
+-rwxrwxrwx 1 govardhan govardhan 1.6M Dec  2 12:13 N17.tsv
+-rwxrwxrwx 1 govardhan govardhan 1.1M Dec  2 12:13 N18.tsv
+-rwxrwxrwx 1 govardhan govardhan 1.5M Dec  2 12:13 N19.tsv
+-rwxrwxrwx 1 govardhan govardhan 2.6M Dec  2 12:13 N2.tsv
+-rwxrwxrwx 1 govardhan govardhan 926K Dec  2 12:13 N20.tsv
+-rwxrwxrwx 1 govardhan govardhan 1.4M Dec  2 12:13 N21.tsv
+-rwxrwxrwx 1 govardhan govardhan 816K Dec  2 12:13 N22.tsv
+-rwxrwxrwx 1 govardhan govardhan 1.2M Dec  2 12:13 N23.tsv
+-rwxrwxrwx 1 govardhan govardhan 1.1M Dec  2 12:13 N24.tsv
+-rwxrwxrwx 1 govardhan govardhan 899K Dec  2 12:13 N25.tsv
+-rwxrwxrwx 1 govardhan govardhan 818K Dec  2 12:13 N26.tsv
+-rwxrwxrwx 1 govardhan govardhan 726K Dec  2 12:13 N27.tsv
+-rwxrwxrwx 1 govardhan govardhan 810K Dec  2 12:13 N3.tsv
+-rwxrwxrwx 1 govardhan govardhan 1.1M Dec  2 12:13 N4.tsv
+-rwxrwxrwx 1 govardhan govardhan 900K Dec  2 12:13 N5.tsv
+-rwxrwxrwx 1 govardhan govardhan 2.3M Dec  2 12:13 N6.tsv
+-rwxrwxrwx 1 govardhan govardhan 720K Dec  2 12:13 N7.tsv
+-rwxrwxrwx 1 govardhan govardhan 872K Dec  2 12:13 N8.tsv
+-rwxrwxrwx 1 govardhan govardhan 709K Dec  2 12:13 N9.tsv
+
+===== 14. GENE DUPLICATION FILES =====
+total 1.6M
+-rwxrwxrwx 1 govardhan govardhan 1.6M Dec  2 12:13 Duplications.tsv
+-rwxrwxrwx 1 govardhan govardhan 1.3K Dec  2 12:13 SpeciesTree_Gene_Duplications_0.5_Support.txt
+
+===== 15. COMPARATIVE GENOMICS STATISTICS =====
+total 236K
+-rwxrwxrwx 1 govardhan govardhan 169K Dec  2 12:13 Duplications_per_Orthogroup.tsv
+-rwxrwxrwx 1 govardhan govardhan  822 Dec  2 12:13 Duplications_per_Species_Tree_Node.tsv
+-rwxrwxrwx 1 govardhan govardhan 6.6K Dec  2 12:13 OrthologuesStats_Totals.tsv
+-rwxrwxrwx 1 govardhan govardhan 4.3K Dec  2 12:13 OrthologuesStats_many-to-many.tsv
+-rwxrwxrwx 1 govardhan govardhan 5.2K Dec  2 12:13 OrthologuesStats_many-to-one.tsv
+-rwxrwxrwx 1 govardhan govardhan 5.0K Dec  2 12:13 OrthologuesStats_one-to-many.tsv
+-rwxrwxrwx 1 govardhan govardhan 6.6K Dec  2 12:13 OrthologuesStats_one-to-one.tsv
+-rwxrwxrwx 1 govardhan govardhan 1.7K Dec  2 12:15 Statistics_Overall.tsv
+-rwxrwxrwx 1 govardhan govardhan  13K Dec  2 12:15 Statistics_PerSpecies.tsv
+
+===== 16. ORIGINAL GENE TREES =====
+1
+
+===== 17. ALL EXISTING CHECKPOINTS =====
+CHUNK10A_COMPLETE.txt
+CHUNK10C_COMPLETE.txt
+CHUNK11C_COMPLETE.txt
+CHUNK11D_COMPLETE.txt
+CHUNK12B_COMPLETE.txt
+CHUNK13B_COMPLETE.txt
+CHUNK13D_COMPLETE.txt
+CHUNK14F_COMPLETE.txt
+CHUNK14G_COMPLETE.txt
+CHUNK14_COMPLETE.txt
+CHUNK15_COMPLETE.txt
+CHUNK16C_COMPLETE.txt
+CHUNK16_COMPLETE.txt
+CHUNK17B_COMPLETE.txt
+CHUNK17C_COMPLETE.txt
+CHUNK17D2_COMPLETE.txt
+CHUNK17D6_COMPLETE.txt
+CHUNK17D7_INPUT_COMPLETE.txt
+CHUNK17D7_MOOSE_COMPLETE.txt
+CHUNK17E_RUN01_COMPLETE.txt
+CHUNK17F_COMPLETE.txt
+CHUNK17G_COMPLETE.txt
+
+===== 18. SAVED PIPELINE SCRIPTS =====
+total 220K
+drwxrwxrwx 1 govardhan govardhan 4.0K Dec  3 05:52 __pycache__
+-rwxrwxrwx 1 govardhan govardhan 9.4K Dec  2 14:31 audit_single_copy_msas.py
+-rwxrwxrwx 1 govardhan govardhan  12K Dec  3 05:50 compare_ml_searches.py
+-rwxrwxrwx 1 govardhan govardhan  13K Dec  2 15:26 concatenate_validated_msas.py
+-rwxrwxrwx 1 govardhan govardhan  14K Dec  2 15:20 final_validate_trimmed_msas.py
+-rwxrwxrwx 1 govardhan govardhan  15K Dec  2 14:52 generate_pending_famsa_msas.py
+-rwxrwxrwx 1 govardhan govardhan 4.2K Dec  3 05:52 prepare_model_comparison.py
+-rwxrwxrwx 1 govardhan govardhan 6.7K Dec  2 15:19 recover_failed_trimmed_msas.py
+-rwxrwxrwx 1 govardhan govardhan  12K Dec  2 14:39 recover_verified_single_copy.py
+-rwxrwxrwx 1 govardhan govardhan 3.0K Dec  4 04:11 run_adaptive_ml_wag.sh
+-rwxrwxrwx 1 govardhan govardhan 3.3K Dec  4 06:46 run_additional_adaptive_ml.sh
+-rwxrwxrwx 1 govardhan govardhan 3.4K Dec  3 03:57 run_additional_ml_searches.sh
+-rwxrwxrwx 1 govardhan govardhan 8.3K Dec  5 15:13 run_fast_phylogenomics.sh
+-rwxrwxrwx 1 govardhan govardhan  17K Dec  4 08:59 run_final_phylogenomics.sh
+-rwxrwxrwx 1 govardhan govardhan 4.6K Dec  3 09:11 run_model_comparison.sh
+-rwxrwxrwx 1 govardhan govardhan 2.1K Dec  2 15:32 run_raxml_ml_first.sh
+-rwxrwxrwx 1 govardhan govardhan  16K Dec  2 15:11 trim_validated_msas.py
+-rwxrwxrwx 1 govardhan govardhan 4.7K Dec  4 06:44 validate_adaptive_ml_tree.py
+-rwxrwxrwx 1 govardhan govardhan 4.4K Dec  3 03:55 validate_first_ml_tree.py
+-rwxrwxrwx 1 govardhan govardhan 7.4K Dec  2 15:28 validate_raxml_inputs.py
+-rwxrwxrwx 1 govardhan govardhan 9.4K Dec  2 14:47 validate_recover_msas.py
+-rwxrwxrwx 1 govardhan govardhan  11K Dec  2 14:37 verify_single_copy_membership.py
+
+==========================================
+CHUNK 18A AUDIT COMPLETE
+No biological input files modified
+No heavy analyses repeated
+Sat Dec  5 15:37:46 UTC 2026
+==========================================

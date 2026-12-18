@@ -1,0 +1,83 @@
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 03-Dec-2026 09:49:08 as follows:
+
+raxml-ng --moose --msa /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/00_input/Bipolaris28_Model_Test.fa --data-type AA --tree /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/00_input/Bipolaris28_Model_Test.nwk --moose-options criterion=BIC/substitution-models=LG,WAG,JTT/rhas=E,I,G,I+G,R,I+R/freerate-categories=2-4 --threads 4 --workers 1 --seed 12345 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/04_MOOSE_2026/Bipolaris_MOOSE
+
+Analysis options:
+  run mode: Model selection
+  start tree(s): user
+  random seed: 12345
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 0.100000, brlen-triplet: 1000.000000
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  model selection information criterion: BIC
+  model selection heuristics: RHAS(ic-delta=10.000000, mode=all significant) FreeRate 
+  model selection substitution models: LG WAG JTT 
+  model selection RHAS: R I+R E I G I+G  (FreeRate categories: 2-4)
+  SIMD kernels: AVX2
+  parallelization: PTHREADS (4 threads), thread pinning: OFF
+
+[00:00:00] Reading alignment from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/00_input/Bipolaris28_Model_Test.fa
+[00:00:02] Loaded alignment with 28 taxa and 2449500 sites
+
+Alignment comprises 1 partitions and 128796 patterns
+
+Partition 0: noname
+Model: LG+G4m
+Alignment sites / patterns: 2449500 / 128796
+Gaps: 3.09 %
+Invariant sites: 88.70 %
+
+
+NOTE: Binary MSA file created: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/04_MOOSE_2026/Bipolaris_MOOSE.raxml.rba
+
+[00:00:04] Loading user starting tree(s) from: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/00_input/Bipolaris28_Model_Test.nwk
+
+Starting model selection with user starting tree using 4 threads
+
+[00:02:06] [  4T] Evaluated model ( 1/60) LG+FC+R2    LogLH = -10227833.720427  BIC = 20456756.084046
+[00:17:42] [  4T] Evaluated model ( 2/60) LG+FC+R3    LogLH = -10222539.604323  BIC = 20446197.274627
+[00:51:24] [  4T] Evaluated model ( 3/60) LG+FC+R4    LogLH = -10220925.222373  BIC = 20442997.933516
+[00:53:02] [  4T] Evaluated model ( 4/60) LG+FC+I+R2  LogLH = -10222543.122934  BIC = 20446189.600453
+[01:25:45] [  4T] Evaluated model ( 5/60) LG+FC+I+R3  LogLH = -10220511.991559  BIC = 20442156.760494
+[01:53:45] [  4T] Evaluated model ( 6/60) LG+FC+I+R4  LogLH = -10220512.023877  BIC = 20442186.247918
+[01:53:47] [  4T] Evaluated model ( 7/60) LG+FC       LogLH = -10393161.116318  BIC = 20787381.453038
+[01:53:54] [  4T] Evaluated model ( 8/60) LG+FC+I     LogLH = -10253242.003919  BIC = 20507557.939635
+[01:54:19] [  4T] Evaluated model ( 9/60) LG+FC+G4    LogLH = -10262841.872257  BIC = 20526757.676310
+[01:55:28] [  4T] Evaluated model (10/60) LG+FC+I+G4  LogLH = -10239757.001623  BIC = 20480602.646438
+[01:55:41] [  4T] Evaluated model (11/56) LG+I+R3     LogLH = -10265326.095186  BIC = 20531505.451252
+[01:57:52] [  4T] Evaluated model (12/47) WAG+FC+I+R3 LogLH = -10178595.638349  BIC = 20358324.054072
+[01:59:43] [  4T] Evaluated model (13/38) WAG+I+R3    LogLH = -10212066.232369  BIC = 20424985.725619
+[02:01:13] [  4T] Evaluated model (14/29) JTT+FC+I+R3 LogLH = -10198978.097004  BIC = 20399088.971382
+[02:02:35] [  4T] Evaluated model (15/20) JTT+I+R3    LogLH = -10216477.566286  BIC = 20433808.393453
+
+Best model(s):
+Partition #0: WAG+FC+I+R3 (LogLH = -10178595.638349  BIC = 20358324.054072)
+
+Model selection time: 7355.265 seconds
+
+NOTE: Binary MSA file updated: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/04_MOOSE_2026/Bipolaris_MOOSE.raxml.rba
+
+Model testing results saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/04_MOOSE_2026/Bipolaris_MOOSE.raxml.moose.json
+Best-fit model saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/04_MOOSE_2026/Bipolaris_MOOSE.raxml.moose.bestModel
+Binary MSA file saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/04_MOOSE_2026/Bipolaris_MOOSE.raxml.rba
+
+Execution log saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/04_MOOSE_2026/Bipolaris_MOOSE.raxml.log
+
+Analysis started: 03-Dec-2026 09:49:08 / finished: 03-Dec-2026 11:51:43
+
+Elapsed time: 7355.764 seconds
+

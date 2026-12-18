@@ -1,0 +1,67 @@
+========================================
+FAST06 - PUBLICATION SOFTWARE AND DATA
+========================================
+
+===== 1. LOCATE PLOTTING ENVIRONMENTS =====
+/home/govardhan/conda	0/6	
+/home/govardhan/conda/envs/bipolaris_of313	3/6	numpy,scipy,Bio
+/home/govardhan/conda/envs/bipolaris_ont	0/6	
+/home/govardhan/conda/envs/bipolaris_phylo	3/6	numpy,scipy,Bio
+/home/govardhan/conda/envs/bipolaris_phylo_313	3/6	numpy,scipy,Bio
+/home/govardhan/miniconda3	5/6	numpy,pandas,matplotlib,scipy,Bio
+/home/govardhan/miniconda3/envs/DMW8	5/6	numpy,pandas,matplotlib,scipy,Bio
+/home/govardhan/miniconda3/envs/EDTA	4/6	numpy,pandas,matplotlib,Bio
+/home/govardhan/miniconda3/envs/bipolaris	2/6	numpy,Bio
+/home/govardhan/miniconda3/envs/busco_latest	4/6	numpy,pandas,matplotlib,Bio
+/home/govardhan/miniconda3/envs/earlgrey	3/6	numpy,pandas,Bio
+/home/govardhan/miniconda3/envs/fusarium_blast	3/6	numpy,pandas,Bio
+/home/govardhan/miniconda3/envs/fusarium_phylo	3/6	numpy,scipy,Bio
+/home/govardhan/miniconda3/envs/kaas_env	2/6	numpy,pandas
+/home/govardhan/miniconda3/envs/kaas_github_test	2/6	numpy,pandas
+/home/govardhan/miniconda3/envs/kofamscan	3/6	numpy,pandas,Bio
+/home/govardhan/miniconda3/envs/orthofinder_clean	2/6	numpy,pandas
+/home/govardhan/miniconda3/envs/ripcal_env	2/6	numpy,pandas
+/home/govardhan/miniconda3/envs/syri_env	5/6	numpy,pandas,matplotlib,scipy,Bio
+/home/govardhan/miniforge3	0/6	
+/home/govardhan/miniforge3/envs/eggnog	2/6	numpy,Bio
+
+===== 2. ACCUMULATION CURVE FORMAT =====
+Genomes	Pan_mean	Pan_P2.5	Pan_P97.5	Core_mean	Core_P2.5	Core_P97.5	Permutations
+1	10131.964	9085.0	11593.0	10131.964	9085.0	11593.0	1000
+2	10874.271	10182.0	12549.0	9391.891	8444.95	9960.0	1000
+3	11275.501	10399.0	12836.025	9080.887	8128.8	9716.0	1000
+4	11601.729	10564.0	13009.2	8854.453	7461.75	9604.075	1000
+
+===== 3. SHARED ORTHOGROUP MATRIX =====
+Genome	Bipsor_BRIP10943a	Bipsor_BRIP27492a	Bipsor_BS112	Bipsor_CS27	Bipsor_LK93	Bipsor_ND90Pr	Bipsor_ND90Pr.ref	Bipsor_ND93-1	Bipsor_WAI2406	Bipsor_WAI2411.1	Bipsor_WAI2411	Bipsor_WAI2431	Bipsor_WAI2432	Bipsor_WAI3285	Bipsor_WAI3295	Bipsor_WAI3382	Bipsor_WAI3384	Bipsor_WAI3398	Bipsor_Yt-6	Bipsor__Sacc.__Shoemaker	Black	DDK_1025	HD_3091	HI_1538	KO_5803	MP_1261	RAJ_3705	RAJ_3972	SEED_28
+Bipsor_BRIP10943a	10143	9673	9908	10044	9813	9363	9363	9957	8662	8595	9673	9624	9560	9566	9617	9664	9638	9641	9778	8491	9851	9706	9797	9621	9701	9832	9793	9881	9704
+
+===== 4. DUPLICATION AUDIT FORMAT =====
+Source_line	Orthogroup	Protein_labels	Unresolved_labels	OG_mismatches	Status
+2	OG0000000	339	0	0	MEMBERSHIP_PASS
+3	OG0000000	334	0	0	MEMBERSHIP_PASS
+4	OG0000000	331	0	0	MEMBERSHIP_PASS
+5	OG0000000	330	0	0	MEMBERSHIP_PASS
+
+===== 5. DUPLICATION SUPPORT THRESHOLDS =====
+Total duplication events: 4853
+Support >= 0.5: 2549
+Support >= 0.7: 2367
+Support >= 0.9: 2317
+Support >= 0.95: 2316
+Support >= 0.98: 2316
+Support >= 1.0: 2316
+
+Duplication event types:
+Non-Terminal 2749
+Terminal 2040
+Non-Terminal: STRIDE 64
+
+===== 6. EXISTING GENE-TREE SCRIPT =====
+
+===== 7. SUSPENDED PROCESS STATUS =====
+    PID STAT     ELAPSED COMMAND
+1190789 T+      18:07:09 bash
+1197234 Tl+     03:49:00 raxml-ng
+
+FAST06 COMPLETE

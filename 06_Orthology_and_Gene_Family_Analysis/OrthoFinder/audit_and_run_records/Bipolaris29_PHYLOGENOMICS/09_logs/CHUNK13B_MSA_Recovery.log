@@ -1,0 +1,78 @@
+=================================================================
+BIPOLARIS 29 - EXISTING MSA RECOVERY
+=================================================================
+Started: 2026-12-02 14:47:24.594557
+Taxa: 29
+Verified orthogroups: 4997
+Protein mappings: 144913
+
+===== VALIDATING EXISTING MSAS =====
+[100/4997] Recovered=44 Pending=56
+[200/4997] Recovered=111 Pending=89
+[300/4997] Recovered=152 Pending=148
+[400/4997] Recovered=210 Pending=190
+[500/4997] Recovered=279 Pending=221
+[600/4997] Recovered=338 Pending=262
+[700/4997] Recovered=405 Pending=295
+[800/4997] Recovered=468 Pending=332
+[900/4997] Recovered=526 Pending=374
+[1000/4997] Recovered=587 Pending=413
+[1100/4997] Recovered=640 Pending=460
+[1200/4997] Recovered=694 Pending=506
+[1300/4997] Recovered=752 Pending=548
+[1400/4997] Recovered=808 Pending=592
+[1500/4997] Recovered=877 Pending=623
+[1600/4997] Recovered=952 Pending=648
+[1700/4997] Recovered=1014 Pending=686
+[1800/4997] Recovered=1074 Pending=726
+[1900/4997] Recovered=1137 Pending=763
+[2000/4997] Recovered=1189 Pending=811
+[2100/4997] Recovered=1250 Pending=850
+[2200/4997] Recovered=1306 Pending=894
+[2300/4997] Recovered=1373 Pending=927
+[2400/4997] Recovered=1436 Pending=964
+[2500/4997] Recovered=1501 Pending=999
+[2600/4997] Recovered=1572 Pending=1028
+[2700/4997] Recovered=1630 Pending=1070
+[2800/4997] Recovered=1694 Pending=1106
+[2900/4997] Recovered=1751 Pending=1149
+[3000/4997] Recovered=1815 Pending=1185
+[3100/4997] Recovered=1876 Pending=1224
+[3200/4997] Recovered=1940 Pending=1260
+[3300/4997] Recovered=1993 Pending=1307
+[3400/4997] Recovered=2056 Pending=1344
+[3500/4997] Recovered=2120 Pending=1380
+[3600/4997] Recovered=2181 Pending=1419
+[3700/4997] Recovered=2249 Pending=1451
+[3800/4997] Recovered=2307 Pending=1493
+[3900/4997] Recovered=2368 Pending=1532
+[4000/4997] Recovered=2428 Pending=1572
+[4100/4997] Recovered=2481 Pending=1619
+[4200/4997] Recovered=2556 Pending=1644
+[4300/4997] Recovered=2614 Pending=1686
+[4400/4997] Recovered=2679 Pending=1721
+[4500/4997] Recovered=2745 Pending=1755
+[4600/4997] Recovered=2806 Pending=1794
+[4700/4997] Recovered=2860 Pending=1840
+[4800/4997] Recovered=2921 Pending=1879
+[4900/4997] Recovered=2976 Pending=1924
+[4997/4997] Recovered=3035 Pending=1962
+
+=================================================================
+BIPOLARIS 29 - MSA RECOVERY SUMMARY
+=================================================================
+Taxa: 29
+Total verified orthogroups: 4997
+Validated existing MSAs: 3035
+Pending new MSAs: 1962
+Recovery percentage: 60.7364%
+
+VALIDATION STATUS COUNTS
+PROTEIN_SEQUENCE_MISMATCH: 1962
+RECOVERED_ORTHOFINDER_MSA: 3035
+
+Output directory: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/02_alignments
+Completed: 2026-12-02 14:49:32.829788
+Original OrthoFinder files unchanged.
+=================================================================
+

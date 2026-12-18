@@ -1,0 +1,28 @@
+=================================================================
+BIPOLARIS 29 - FIRST ML TREE VALIDATION
+=================================================================
+Expected taxa: 29
+Observed taxa: 29
+Unique taxa: 29
+Missing taxa: []
+Unexpected taxa: []
+Duplicate labels: []
+Identical taxon pair present: True
+ND90Pr pair tree distance: 0.0
+Branches: 55
+Missing branch lengths: 0
+Invalid branch lengths: 0
+Zero-length branches: 2
+Near-zero branches: 2
+Total tree length: 0.2274600000
+Final log-likelihood: -10307959.027263
+Gamma alpha: 0.020134
+Runtime seconds: 1095.270
+Runtime minutes: 18.255
+Tree SHA256: d203847fc0e768c0defad11afbc7159a4ddae88eec7c4720c18a489ce2111f98
+Checksum validation: PASS
+Final validation: PASS
+Completed: 2026-12-03 03:56:13.338428
+=================================================================
+
+CHUNK 17C SUCCESSFULLY COMPLETED.

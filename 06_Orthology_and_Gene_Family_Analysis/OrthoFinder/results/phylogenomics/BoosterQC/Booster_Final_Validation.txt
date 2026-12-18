@@ -1,0 +1,9 @@
+Bootstrap trees: 1000
+Reference branches: 25
+Booster TBE difference: 3.333000000793618e-05
+Booster FBP difference: 1.4210854715202004e-14
+TBE cross-validation: PASS
+FBP cross-validation: PASS
+Batch stability assessment: COMPLETED
+Original bootstrap convergence: NOT CONVERGED
+Original biological results unchanged.

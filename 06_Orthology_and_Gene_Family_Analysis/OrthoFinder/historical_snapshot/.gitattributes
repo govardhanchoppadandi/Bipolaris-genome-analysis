@@ -1,0 +1,2 @@
+# Preserve original script bytes and line endings for checksum verification.
+* -text

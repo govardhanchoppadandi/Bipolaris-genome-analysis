@@ -1,0 +1,28 @@
+BIPOLARIS ADAPTIVE ML TREE VALIDATION
+=======================================================
+Expected taxa: 28
+Observed taxa: 28
+Unique taxa: 28
+Missing taxa: 0
+Unexpected taxa: 0
+Duplicate taxon labels: 0
+Alignment sites: 2449500
+Branch lengths: 53
+Zero-length branches: 0
+Near-zero branches (<=1e-6): 0
+Total tree length: 0.2376180000
+Preliminary topology splits: 25
+Adaptive topology splits: 25
+Shared splits: 24
+Robinson-Foulds distance: 2
+Normalized RF distance: 0.04000000
+Identical unrooted topology: False
+
+Optimized model:
+WAG+FC+IU{0.612142}+R3{4.527186/0.481521/21.070543}{0.090232/0.902316/0.007452}, noname = 1-2449500
+
+Tree SHA256: 2a74bd4cf0e3deab3138e931fa416c133d918451282e4c96cfc515be39de4f63
+Model SHA256: 159765322e73bde8389f465957d6553ed80e7364d7ef1fe3df9b0fed360cdf99
+
+Independent tree validation: PASS
+Completed: 2026-12-04T06:44:26.068205

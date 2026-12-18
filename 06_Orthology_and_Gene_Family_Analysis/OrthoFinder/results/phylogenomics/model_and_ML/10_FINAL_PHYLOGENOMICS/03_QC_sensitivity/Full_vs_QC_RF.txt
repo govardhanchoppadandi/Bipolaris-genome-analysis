@@ -1,0 +1,32 @@
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 04-Dec-2026 09:13:06 as follows:
+
+raxml-ng --rfdist --tree /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/03_QC_sensitivity/Full_vs_QC_Trees.nwk --nofiles
+
+Analysis options:
+  run mode: RF distance computation
+  start tree(s): user
+  random seed: 1796375586
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (auto)
+
+Reading input trees from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/03_QC_sensitivity/Full_vs_QC_Trees.nwk
+Loaded 2 trees with 28 taxa.
+
+Average absolute RF distance in this tree set: 0.000000
+Average relative RF distance in this tree set: 0.000000
+Number of unique topologies in this tree set: 1
+
+Analysis started: 04-Dec-2026 09:13:06 / finished: 04-Dec-2026 09:13:06
+
+Elapsed time: 0.020 seconds
+

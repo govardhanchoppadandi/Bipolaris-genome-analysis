@@ -1,0 +1,21 @@
+=================================================================
+BIPOLARIS 29 - PROTEIN RECOVERY SUMMARY
+=================================================================
+Taxa: 29
+Input proteins: 308532
+Recovered orthogroups: 4997
+Recovered FASTA files: 4997
+Newly created FASTAs: 4997
+Validated and reused FASTAs: 0
+Sequences per orthogroup: 29
+Total recovered proteins: 144913
+Total amino acid residues: 74382938
+Unique genome-protein pairs: 144913
+Taxon occupancy: 100%
+Exact original membership: PASS
+Duplicate protein assignments: 0
+Missing orthogroups: 0
+Output directory: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/01_single_copy_orthologues
+Completed: 2026-12-02 14:42:39.017339
+Original OrthoFinder files unchanged.
+=================================================================

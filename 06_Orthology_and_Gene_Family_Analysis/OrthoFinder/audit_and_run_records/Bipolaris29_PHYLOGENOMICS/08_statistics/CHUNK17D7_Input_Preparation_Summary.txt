@@ -1,0 +1,21 @@
+=================================================================
+BIPOLARIS - MODEL COMPARISON INPUT PREPARATION
+=================================================================
+Original taxa: 29
+Model assessment taxa: 28
+Retained identical representative: Bipsor_ND90Pr
+Excluded duplicate: Bipsor_ND90Pr.ref
+Original alignment sites: 2449502
+Fully undetermined sites removed: 2
+Effective alignment sites: 2449500
+Alignment-tree taxon equivalence: PASS
+Source alignment checksum: PASS
+Source Run03 tree checksum: PASS
+Prepared alignment: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/00_input/Bipolaris28_Model_Test.fa
+Prepared tree: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/00_input/Bipolaris28_Model_Test.nwk
+Alignment SHA256: 6378bf981c3d24e500ae5ceaca69323c04ce238bbbc2c53f5afa67093f30c1cd
+Tree SHA256: d6381bc6a44f2580e1996f3f041972ff0374145f1d0ee372549c23bbcc8dd60c
+Original files unchanged.
+Final validation: PASS
+Completed: 2026-12-03 05:52:43.426422
+=================================================================

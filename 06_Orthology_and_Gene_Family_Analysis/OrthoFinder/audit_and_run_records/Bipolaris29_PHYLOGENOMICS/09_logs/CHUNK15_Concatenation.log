@@ -1,0 +1,119 @@
+python3: can't open file '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/00_scripts/concatenate_validated_msas.py': [Errno 2] No such file or directory
+=================================================================
+BIPOLARIS 29 - SUPERMATRIX CONCATENATION
+=================================================================
+Started: 2026-12-02 15:26:54.982191
+Taxa: 29
+Orthogroups: 4997
+Full dataset: 4997
+QC-filtered dataset: 4763
+Excluded orthogroups: 234
+
+===== VERIFYING INPUT ALIGNMENTS =====
+[250/4997] Verified=250
+[500/4997] Verified=500
+[750/4997] Verified=750
+[1000/4997] Verified=1000
+[1250/4997] Verified=1250
+[1500/4997] Verified=1500
+[1750/4997] Verified=1750
+[2000/4997] Verified=2000
+[2250/4997] Verified=2250
+[2500/4997] Verified=2500
+[2750/4997] Verified=2750
+[3000/4997] Verified=3000
+[3250/4997] Verified=3250
+[3500/4997] Verified=3500
+[3750/4997] Verified=3750
+[4000/4997] Verified=4000
+[4250/4997] Verified=4250
+[4500/4997] Verified=4500
+[4750/4997] Verified=4750
+[4997/4997] Verified=4997
+
+===== Full_Dataset =====
+[500/4997] Columns=263869
+[1000/4997] Columns=500254
+[1500/4997] Columns=747212
+[2000/4997] Columns=987497
+[2500/4997] Columns=1236865
+[3000/4997] Columns=1480384
+[3500/4997] Columns=1712934
+[4000/4997] Columns=1947609
+[4500/4997] Columns=2192559
+[4997/4997] Columns=2449502
+=================================================================
+BIPOLARIS 29 - Full_Dataset
+=================================================================
+Taxa: 29
+Orthogroups: 4997
+Alignment length: 2449502
+Total alignment cells: 71035558
+Standard amino acid residues: 68868819
+Gap characters: 2166526
+Other characters: 213
+Gap percentage: 3.049918%
+Constant observed sites: 2172614
+Variable sites: 276886
+Parsimony-informative sites: 70970
+Sites without standard amino acids: 2
+Partitions: 4997
+FASTA SHA256: 60566c70ff12c677f730817ad7d6f77c470c18db166c54b52d317c0e495c93cb
+PHYLIP SHA256: 9ff9ccd087a3687e3db69e5914c5cd6e9f438bb035ef670d53ebbd0773ed70a0
+FASTA validation: PASS
+PHYLIP validation: PASS
+Partition coordinate validation: PASS
+Completed: 2026-12-02 15:27:28.006055
+=================================================================
+
+
+===== QC_Filtered_Dataset =====
+[500/4763] Columns=265718
+[1000/4763] Columns=511659
+[1500/4763] Columns=757559
+[2000/4763] Columns=1018848
+[2500/4763] Columns=1262196
+[3000/4763] Columns=1510913
+[3500/4763] Columns=1749682
+[4000/4763] Columns=1995503
+[4500/4763] Columns=2253782
+[4763/4763] Columns=2392065
+=================================================================
+BIPOLARIS 29 - QC_Filtered_Dataset
+=================================================================
+Taxa: 29
+Orthogroups: 4763
+Alignment length: 2392065
+Total alignment cells: 69369885
+Standard amino acid residues: 67257883
+Gap characters: 2111792
+Other characters: 210
+Gap percentage: 3.044249%
+Constant observed sites: 2122509
+Variable sites: 269554
+Parsimony-informative sites: 68956
+Sites without standard amino acids: 2
+Partitions: 4763
+FASTA SHA256: 0151fc1d88edb4cd34e1168080938069939c09647068e203ab78113e39a2ca99
+PHYLIP SHA256: 6bc44b1950bfce92e502e1b793319eb8c75e829379257a0196a90c455c389021
+FASTA validation: PASS
+PHYLIP validation: PASS
+Partition coordinate validation: PASS
+Completed: 2026-12-02 15:27:36.493316
+=================================================================
+
+BIPOLARIS 29 - CHUNK 15 COMPLETE
+Taxa: 29
+Full dataset orthogroups: 4997
+Full dataset sites: 2449502
+QC-filtered orthogroups: 4763
+QC-filtered sites: 2392065
+Unique excluded orthogroups: 234
+FASTA validation: PASS
+PHYLIP validation: PASS
+Partition coordinate validation: PASS
+Final validation: PASS
+Completed: 2026-12-02 15:27:36.519671
+Original trimmed alignments unchanged.
+
+CHUNK 15 SUCCESSFULLY COMPLETED.

@@ -1,0 +1,39 @@
+================================================
+BIPOLARIS FINAL PIPELINE COMPLETION
+================================================
+===== VERIFY IQ-TREE gCF RESULTS =====
+Unrooted_4872_Gene_Trees.nwk: OK
+Bipolaris_gCF.cf.tree: OK
+Bipolaris_gCF.cf.branch: OK
+Bipolaris_gCF.cf.stat: OK
+IQTree_gCF_Cross_Validation.tsv: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk: OK
+
+===== FINAL SUPPORT COMPARISON =====
+===== INDEPENDENT BOOTSTRAP VALIDATION =====
+Bootstrap_001: 50 trees PASS
+Bootstrap_002: 50 trees PASS
+Bootstrap_003: 50 trees PASS
+Bootstrap_004: 50 trees PASS
+Bootstrap_005: 50 trees PASS
+Bootstrap_006: 50 trees PASS
+Bootstrap_007: 50 trees PASS
+Bootstrap_008: 50 trees PASS
+Bootstrap_009: 50 trees PASS
+Bootstrap_010: 50 trees PASS
+Bootstrap_011: 50 trees PASS
+Bootstrap_012: 50 trees PASS
+Bootstrap_013: 50 trees PASS
+Bootstrap_014: 50 trees PASS
+Bootstrap_015: 50 trees PASS
+Bootstrap_016: 50 trees PASS
+Bootstrap_017: 50 trees PASS
+Bootstrap_018: 50 trees PASS
+Bootstrap_019: 50 trees PASS
+Bootstrap_020: 50 trees PASS
+Total independently validated bootstrap trees: 1000
+Traceback (most recent call last):
+  File "/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/00_scripts/final_support_comparison_after_gcf.py", line 317, in <module>
+    assert errors[scale] <= 0.51, errors
+           ^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {1: 99.0, 100: 44.77777777777778}

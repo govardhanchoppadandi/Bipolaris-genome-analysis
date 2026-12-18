@@ -1,0 +1,98 @@
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 04-Dec-2026 07:36:50 as follows:
+
+raxml-ng --search --msa /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/00_input/Bipolaris28_Model_Test.fa --model WAG+FC+I+R3 --tree rand{1} --opt-topology adaptive --opt-model on --opt-branches on --lh-epsilon 0.1 --threads 4 --workers 1 --seed 45678 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/09_Adaptive_ML_WAG/Bipolaris28_Adaptive_ML_Run04
+
+Analysis options:
+  run mode: ML tree search (adaptive)
+  start tree(s): random (1)
+  random seed: 45678
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 0.100000, brlen-triplet: 1000.000000
+  stopping rule: OFF
+  fast spr radius: AUTO
+  spr subtree cutoff: 1.000000
+  fast CLV updates: ON
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  SIMD kernels: AVX2
+  parallelization: PTHREADS (4 threads), thread pinning: OFF
+
+[00:00:00] Reading alignment from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/00_input/Bipolaris28_Model_Test.fa
+[00:00:02] Loaded alignment with 28 taxa and 2449500 sites
+
+Alignment comprises 1 partitions and 128796 patterns
+
+Partition 0: noname
+Model: WAG+FC+I+R3
+Alignment sites / patterns: 2449500 / 128796
+Gaps: 3.09 %
+Invariant sites: 88.70 %
+
+
+[00:00:03] Adaptive mode: Predicting difficulty of the MSA ...
+[00:00:03] Parallel parsimony: 24 trees with 4 threads
+[00:00:08] Predicted difficulty: 0.34
+
+NOTE: Binary MSA file created: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/09_Adaptive_ML_WAG/Bipolaris28_Adaptive_ML_Run04.raxml.rba
+
+[00:00:09] Generating 1 random starting tree(s) with 28 taxa
+Parallelization scheme: 1 worker(s) x 4 thread(s)
+
+Parallel reduction/worker buffer size: 1 KB  / 0 KB
+
+[00:00:09] Data distribution: max. partitions/sites/weight per thread: 1 / 32199 / 1931940
+[00:00:09] Data distribution: max. searches per worker: 1
+
+Starting ML tree search with 1 distinct starting trees
+
+[00:00:09 -12476846.512885] Heuristic: adaptive, stopping rules: off, epsilon = 0.100000
+[00:00:09 -12476846.512885] Initial branch length optimization
+[00:00:18 -10686019.690652] Model parameter optimization (eps = 10.000000)
+[00:04:39 -10451822.168366] FAST spr round 1 (radius: 25)
+[00:08:48 -10209383.525946] FAST spr round 2 (radius: 25)
+[00:10:51 -10190402.968785] FAST spr round 3 (radius: 25)
+[00:12:18 -10190109.775176] FAST spr round 4 (radius: 25)
+[00:13:38 -10190109.775151] Model parameter optimization (eps = 3.000000)
+[00:15:04 -10178491.646314] SLOW spr round 1 (radius: 7)
+[00:19:36 -10178491.646048] SLOW spr round 2 (radius: 14)
+[00:21:36 -10178491.646048] Model parameter optimization (eps = 0.100000)
+
+[00:22:35] ML tree search #1, logLikelihood: -10178480.327950
+
+
+Optimized model parameters:
+
+   Partition 0: noname
+   Rate heterogeneity: FREE (3 cats, mean),  weights&rates: (0.916597,0.513992) (0.077679,5.100154) (0.005724,23.183106) 
+   P-inv (ML): 0.628312
+   Base frequencies (empirical): 0.088650 0.057390 0.039259 0.058240 0.011060 0.041909 0.062848 0.068233 0.023466 0.049757 0.084930 0.052934 0.022358 0.036979 0.059843 0.078488 0.060330 0.014277 0.028646 0.060406 
+   Substitution rates (model): 0.551571 0.509848 0.738998 1.027040 0.908598 1.582850 1.416720 0.316954 0.193335 0.397915 0.906265 0.893496 0.210494 1.438550 3.370790 2.121110 0.113133 0.240735 2.006010 0.635346 0.147304 0.528191 3.035500 0.439157 0.584665 2.137150 0.186979 0.497671 5.351420 0.683162 0.102711 0.679489 1.224190 0.554413 1.163920 0.381533 0.251849 5.429420 0.265256 1.543640 0.947198 1.125560 3.956290 0.554236 0.131528 3.012010 0.198221 0.096162 0.195081 3.974230 2.030060 0.071917 1.086000 0.196246 0.030295 0.616783 6.174160 0.865584 0.930676 0.039437 0.084805 0.479855 0.103754 0.046730 0.423984 1.071760 0.374866 0.129767 0.325711 0.152335 0.098818 0.021352 0.306674 0.248972 0.170135 0.384287 0.074034 0.390482 0.398020 0.109404 1.407660 0.512984 0.717070 0.543833 1.002140 5.469470 0.330052 4.294110 0.113917 0.869489 3.894900 1.545260 0.099921 0.933372 1.028870 0.857928 0.215737 0.227710 0.301281 0.567717 0.570025 0.127395 0.154263 2.584430 0.315124 0.081134 0.682355 0.704939 0.822765 0.156557 0.196303 0.588731 0.249410 0.030450 0.061304 0.373558 0.174100 0.049931 0.243570 1.341820 0.225833 0.336983 0.103604 0.187247 0.138190 0.499462 0.890432 0.404141 0.679371 0.696198 0.740169 0.473307 0.262569 3.873440 0.118358 3.170970 0.323832 4.257460 1.059470 0.099929 0.319440 1.458160 0.212483 0.420170 7.821300 0.257555 4.854020 2.115170 0.415844 0.344739 0.326622 0.665309 0.398618 1.800340 0.934276 0.088836 0.556896 0.967130 1.386980 0.137505 0.133264 0.305434 1.190630 0.171329 0.493905 1.516120 0.515706 0.428437 2.058450 0.161444 0.545931 0.171903 1.529640 6.454280 0.649892 1.613280 0.795384 0.139405 0.216046 0.314887 4.378020 0.523742 0.786993 0.232739 0.110864 0.291148 1.388230 2.485390 0.365369 0.314730 
+
+
+Final LogLikelihood: -10178480.327950
+
+AIC score: 20357114.655900 / AICc score: 20357114.660804 / BIC score: 20358093.433275
+Free parameters (model + branch lengths): 77
+
+Best ML tree saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/09_Adaptive_ML_WAG/Bipolaris28_Adaptive_ML_Run04.raxml.bestTree
+Optimized model saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/09_Adaptive_ML_WAG/Bipolaris28_Adaptive_ML_Run04.raxml.bestModel
+
+Execution log saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/09_Adaptive_ML_WAG/Bipolaris28_Adaptive_ML_Run04.raxml.log
+
+Analysis started: 04-Dec-2026 07:36:50 / finished: 04-Dec-2026 07:59:25
+
+Elapsed time: 1355.259 seconds
+

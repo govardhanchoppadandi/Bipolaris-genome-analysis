@@ -1,0 +1,8 @@
+Reference taxa: 28
+Reference internal splits: 25
+Total validated gene trees: 4872
+Fully resolved gene trees: 0
+Not fully resolved gene trees: 4872
+Artificial resolution: NONE
+All validated trees retained: YES
+Independent split-count audit: PASS

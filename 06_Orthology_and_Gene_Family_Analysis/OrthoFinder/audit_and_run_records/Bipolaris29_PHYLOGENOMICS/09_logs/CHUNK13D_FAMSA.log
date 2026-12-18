@@ -1,0 +1,351 @@
+=================================================================
+BIPOLARIS 29 - FAMSA ALIGNMENT GENERATION
+=================================================================
+Started: 2026-12-02 14:52:30.629445
+Taxa: 29
+Total orthogroups: 4997
+Recovered MSAs: 3035
+Pending MSAs: 1962
+Parallel workers: 4
+Threads per FAMSA job: 1
+Batch size: 100
+FAMSA: /home/govardhan/conda/envs/bipolaris_of313/bin/famsa
+
+Total batches: 20
+
+===== STARTING FAMSA BATCHES =====
+
+===== BATCH 1/20 (100 OGs) =====
+[10/1962] New=10 Reused=0 Failed=0
+[20/1962] New=20 Reused=0 Failed=0
+[30/1962] New=30 Reused=0 Failed=0
+[40/1962] New=40 Reused=0 Failed=0
+[50/1962] New=50 Reused=0 Failed=0
+[60/1962] New=60 Reused=0 Failed=0
+[70/1962] New=70 Reused=0 Failed=0
+[80/1962] New=80 Reused=0 Failed=0
+[90/1962] New=90 Reused=0 Failed=0
+[100/1962] New=100 Reused=0 Failed=0
+Batch 1: COMPLETE
+
+===== BATCH 2/20 (100 OGs) =====
+[110/1962] New=110 Reused=0 Failed=0
+[120/1962] New=120 Reused=0 Failed=0
+[130/1962] New=130 Reused=0 Failed=0
+[140/1962] New=140 Reused=0 Failed=0
+[150/1962] New=150 Reused=0 Failed=0
+[160/1962] New=160 Reused=0 Failed=0
+[170/1962] New=170 Reused=0 Failed=0
+[180/1962] New=180 Reused=0 Failed=0
+[190/1962] New=190 Reused=0 Failed=0
+[200/1962] New=200 Reused=0 Failed=0
+Batch 2: COMPLETE
+
+===== BATCH 3/20 (100 OGs) =====
+[210/1962] New=210 Reused=0 Failed=0
+[220/1962] New=220 Reused=0 Failed=0
+[230/1962] New=230 Reused=0 Failed=0
+[240/1962] New=240 Reused=0 Failed=0
+[250/1962] New=250 Reused=0 Failed=0
+[260/1962] New=260 Reused=0 Failed=0
+[270/1962] New=270 Reused=0 Failed=0
+[280/1962] New=280 Reused=0 Failed=0
+[290/1962] New=290 Reused=0 Failed=0
+[300/1962] New=300 Reused=0 Failed=0
+Batch 3: COMPLETE
+
+===== BATCH 4/20 (100 OGs) =====
+[310/1962] New=310 Reused=0 Failed=0
+[320/1962] New=320 Reused=0 Failed=0
+[330/1962] New=330 Reused=0 Failed=0
+[340/1962] New=340 Reused=0 Failed=0
+[350/1962] New=350 Reused=0 Failed=0
+[360/1962] New=360 Reused=0 Failed=0
+[370/1962] New=370 Reused=0 Failed=0
+[380/1962] New=380 Reused=0 Failed=0
+[390/1962] New=390 Reused=0 Failed=0
+[400/1962] New=400 Reused=0 Failed=0
+Batch 4: COMPLETE
+
+===== BATCH 5/20 (100 OGs) =====
+[410/1962] New=410 Reused=0 Failed=0
+[420/1962] New=420 Reused=0 Failed=0
+[430/1962] New=430 Reused=0 Failed=0
+[440/1962] New=440 Reused=0 Failed=0
+[450/1962] New=450 Reused=0 Failed=0
+[460/1962] New=460 Reused=0 Failed=0
+[470/1962] New=470 Reused=0 Failed=0
+[480/1962] New=480 Reused=0 Failed=0
+[490/1962] New=490 Reused=0 Failed=0
+[500/1962] New=500 Reused=0 Failed=0
+Batch 5: COMPLETE
+
+===== BATCH 6/20 (100 OGs) =====
+[510/1962] New=510 Reused=0 Failed=0
+[520/1962] New=520 Reused=0 Failed=0
+[530/1962] New=530 Reused=0 Failed=0
+[540/1962] New=540 Reused=0 Failed=0
+[550/1962] New=550 Reused=0 Failed=0
+[560/1962] New=560 Reused=0 Failed=0
+[570/1962] New=570 Reused=0 Failed=0
+[580/1962] New=580 Reused=0 Failed=0
+[590/1962] New=590 Reused=0 Failed=0
+[600/1962] New=600 Reused=0 Failed=0
+Batch 6: COMPLETE
+
+===== BATCH 7/20 (100 OGs) =====
+[610/1962] New=610 Reused=0 Failed=0
+[620/1962] New=620 Reused=0 Failed=0
+[630/1962] New=630 Reused=0 Failed=0
+[640/1962] New=640 Reused=0 Failed=0
+[650/1962] New=650 Reused=0 Failed=0
+[660/1962] New=660 Reused=0 Failed=0
+[670/1962] New=670 Reused=0 Failed=0
+[680/1962] New=680 Reused=0 Failed=0
+[690/1962] New=690 Reused=0 Failed=0
+[700/1962] New=700 Reused=0 Failed=0
+Batch 7: COMPLETE
+
+===== BATCH 8/20 (100 OGs) =====
+[710/1962] New=710 Reused=0 Failed=0
+[720/1962] New=720 Reused=0 Failed=0
+[730/1962] New=730 Reused=0 Failed=0
+[740/1962] New=740 Reused=0 Failed=0
+[750/1962] New=750 Reused=0 Failed=0
+[760/1962] New=760 Reused=0 Failed=0
+[770/1962] New=770 Reused=0 Failed=0
+[780/1962] New=780 Reused=0 Failed=0
+[790/1962] New=790 Reused=0 Failed=0
+[800/1962] New=800 Reused=0 Failed=0
+Batch 8: COMPLETE
+
+===== BATCH 9/20 (100 OGs) =====
+[810/1962] New=810 Reused=0 Failed=0
+[820/1962] New=820 Reused=0 Failed=0
+[830/1962] New=830 Reused=0 Failed=0
+[840/1962] New=840 Reused=0 Failed=0
+[850/1962] New=850 Reused=0 Failed=0
+[860/1962] New=860 Reused=0 Failed=0
+[870/1962] New=870 Reused=0 Failed=0
+[880/1962] New=880 Reused=0 Failed=0
+[890/1962] New=890 Reused=0 Failed=0
+[900/1962] New=900 Reused=0 Failed=0
+Batch 9: COMPLETE
+
+===== BATCH 10/20 (100 OGs) =====
+[910/1962] New=910 Reused=0 Failed=0
+[920/1962] New=920 Reused=0 Failed=0
+[930/1962] New=930 Reused=0 Failed=0
+[940/1962] New=940 Reused=0 Failed=0
+[950/1962] New=950 Reused=0 Failed=0
+[960/1962] New=960 Reused=0 Failed=0
+[970/1962] New=970 Reused=0 Failed=0
+[980/1962] New=980 Reused=0 Failed=0
+[990/1962] New=990 Reused=0 Failed=0
+[1000/1962] New=1000 Reused=0 Failed=0
+Batch 10: COMPLETE
+
+===== BATCH 11/20 (100 OGs) =====
+[1010/1962] New=1010 Reused=0 Failed=0
+[1020/1962] New=1020 Reused=0 Failed=0
+[1030/1962] New=1030 Reused=0 Failed=0
+[1040/1962] New=1040 Reused=0 Failed=0
+[1050/1962] New=1050 Reused=0 Failed=0
+[1060/1962] New=1060 Reused=0 Failed=0
+[1070/1962] New=1070 Reused=0 Failed=0
+[1080/1962] New=1080 Reused=0 Failed=0
+[1090/1962] New=1090 Reused=0 Failed=0
+[1100/1962] New=1100 Reused=0 Failed=0
+Batch 11: COMPLETE
+
+===== BATCH 12/20 (100 OGs) =====
+[1110/1962] New=1110 Reused=0 Failed=0
+[1120/1962] New=1120 Reused=0 Failed=0
+[1130/1962] New=1130 Reused=0 Failed=0
+[1140/1962] New=1140 Reused=0 Failed=0
+[1150/1962] New=1150 Reused=0 Failed=0
+[1160/1962] New=1160 Reused=0 Failed=0
+[1170/1962] New=1170 Reused=0 Failed=0
+[1180/1962] New=1180 Reused=0 Failed=0
+[1190/1962] New=1190 Reused=0 Failed=0
+[1200/1962] New=1200 Reused=0 Failed=0
+Batch 12: COMPLETE
+
+===== BATCH 13/20 (100 OGs) =====
+[1210/1962] New=1210 Reused=0 Failed=0
+[1220/1962] New=1220 Reused=0 Failed=0
+[1230/1962] New=1230 Reused=0 Failed=0
+[1240/1962] New=1240 Reused=0 Failed=0
+[1250/1962] New=1250 Reused=0 Failed=0
+[1260/1962] New=1260 Reused=0 Failed=0
+[1270/1962] New=1270 Reused=0 Failed=0
+[1280/1962] New=1280 Reused=0 Failed=0
+[1290/1962] New=1290 Reused=0 Failed=0
+[1300/1962] New=1300 Reused=0 Failed=0
+Batch 13: COMPLETE
+
+===== BATCH 14/20 (100 OGs) =====
+[1310/1962] New=1310 Reused=0 Failed=0
+[1320/1962] New=1320 Reused=0 Failed=0
+[1330/1962] New=1330 Reused=0 Failed=0
+[1340/1962] New=1340 Reused=0 Failed=0
+[1350/1962] New=1350 Reused=0 Failed=0
+[1360/1962] New=1360 Reused=0 Failed=0
+[1370/1962] New=1370 Reused=0 Failed=0
+[1380/1962] New=1380 Reused=0 Failed=0
+[1390/1962] New=1390 Reused=0 Failed=0
+[1400/1962] New=1400 Reused=0 Failed=0
+Batch 14: COMPLETE
+
+===== BATCH 15/20 (100 OGs) =====
+[1410/1962] New=1410 Reused=0 Failed=0
+[1420/1962] New=1420 Reused=0 Failed=0
+[1430/1962] New=1430 Reused=0 Failed=0
+[1440/1962] New=1440 Reused=0 Failed=0
+[1450/1962] New=1450 Reused=0 Failed=0
+[1460/1962] New=1460 Reused=0 Failed=0
+[1470/1962] New=1470 Reused=0 Failed=0
+[1480/1962] New=1480 Reused=0 Failed=0
+[1490/1962] New=1490 Reused=0 Failed=0
+[1500/1962] New=1500 Reused=0 Failed=0
+Batch 15: COMPLETE
+
+===== BATCH 16/20 (100 OGs) =====
+[1510/1962] New=1510 Reused=0 Failed=0
+[1520/1962] New=1520 Reused=0 Failed=0
+[1530/1962] New=1530 Reused=0 Failed=0
+[1540/1962] New=1540 Reused=0 Failed=0
+[1550/1962] New=1550 Reused=0 Failed=0
+[1560/1962] New=1560 Reused=0 Failed=0
+[1570/1962] New=1570 Reused=0 Failed=0
+[1580/1962] New=1580 Reused=0 Failed=0
+[1590/1962] New=1590 Reused=0 Failed=0
+[1600/1962] New=1600 Reused=0 Failed=0
+Batch 16: COMPLETE
+
+===== BATCH 17/20 (100 OGs) =====
+[1610/1962] New=1610 Reused=0 Failed=0
+[1620/1962] New=1620 Reused=0 Failed=0
+[1630/1962] New=1630 Reused=0 Failed=0
+[1640/1962] New=1640 Reused=0 Failed=0
+[1650/1962] New=1650 Reused=0 Failed=0
+[1660/1962] New=1660 Reused=0 Failed=0
+[1670/1962] New=1670 Reused=0 Failed=0
+[1680/1962] New=1680 Reused=0 Failed=0
+[1690/1962] New=1690 Reused=0 Failed=0
+[1700/1962] New=1700 Reused=0 Failed=0
+Batch 17: COMPLETE
+
+===== BATCH 18/20 (100 OGs) =====
+[1710/1962] New=1710 Reused=0 Failed=0
+[1720/1962] New=1720 Reused=0 Failed=0
+[1730/1962] New=1730 Reused=0 Failed=0
+[1740/1962] New=1740 Reused=0 Failed=0
+[1750/1962] New=1750 Reused=0 Failed=0
+[1760/1962] New=1760 Reused=0 Failed=0
+[1770/1962] New=1770 Reused=0 Failed=0
+[1780/1962] New=1780 Reused=0 Failed=0
+[1790/1962] New=1790 Reused=0 Failed=0
+[1800/1962] New=1800 Reused=0 Failed=0
+Batch 18: COMPLETE
+
+===== BATCH 19/20 (100 OGs) =====
+[1810/1962] New=1810 Reused=0 Failed=0
+[1820/1962] New=1820 Reused=0 Failed=0
+[1830/1962] New=1830 Reused=0 Failed=0
+[1840/1962] New=1840 Reused=0 Failed=0
+[1850/1962] New=1850 Reused=0 Failed=0
+[1860/1962] New=1860 Reused=0 Failed=0
+[1870/1962] New=1870 Reused=0 Failed=0
+[1880/1962] New=1880 Reused=0 Failed=0
+[1890/1962] New=1890 Reused=0 Failed=0
+[1900/1962] New=1900 Reused=0 Failed=0
+Batch 19: COMPLETE
+
+===== BATCH 20/20 (62 OGs) =====
+[1910/1962] New=1910 Reused=0 Failed=0
+[1920/1962] New=1920 Reused=0 Failed=0
+[1930/1962] New=1930 Reused=0 Failed=0
+[1940/1962] New=1940 Reused=0 Failed=0
+[1950/1962] New=1950 Reused=0 Failed=0
+[1960/1962] New=1960 Reused=0 Failed=0
+[1962/1962] New=1962 Reused=0 Failed=0
+Batch 20: COMPLETE
+
+===== FINAL VALIDATION OF ALL MSAS =====
+[100/4997] Valid=100 Invalid=0
+[200/4997] Valid=200 Invalid=0
+[300/4997] Valid=300 Invalid=0
+[400/4997] Valid=400 Invalid=0
+[500/4997] Valid=500 Invalid=0
+[600/4997] Valid=600 Invalid=0
+[700/4997] Valid=700 Invalid=0
+[800/4997] Valid=800 Invalid=0
+[900/4997] Valid=900 Invalid=0
+[1000/4997] Valid=1000 Invalid=0
+[1100/4997] Valid=1100 Invalid=0
+[1200/4997] Valid=1200 Invalid=0
+[1300/4997] Valid=1300 Invalid=0
+[1400/4997] Valid=1400 Invalid=0
+[1500/4997] Valid=1500 Invalid=0
+[1600/4997] Valid=1600 Invalid=0
+[1700/4997] Valid=1700 Invalid=0
+[1800/4997] Valid=1800 Invalid=0
+[1900/4997] Valid=1900 Invalid=0
+[2000/4997] Valid=2000 Invalid=0
+[2100/4997] Valid=2100 Invalid=0
+[2200/4997] Valid=2200 Invalid=0
+[2300/4997] Valid=2300 Invalid=0
+[2400/4997] Valid=2400 Invalid=0
+[2500/4997] Valid=2500 Invalid=0
+[2600/4997] Valid=2600 Invalid=0
+[2700/4997] Valid=2700 Invalid=0
+[2800/4997] Valid=2800 Invalid=0
+[2900/4997] Valid=2900 Invalid=0
+[3000/4997] Valid=3000 Invalid=0
+[3100/4997] Valid=3100 Invalid=0
+[3200/4997] Valid=3200 Invalid=0
+[3300/4997] Valid=3300 Invalid=0
+[3400/4997] Valid=3400 Invalid=0
+[3500/4997] Valid=3500 Invalid=0
+[3600/4997] Valid=3600 Invalid=0
+[3700/4997] Valid=3700 Invalid=0
+[3800/4997] Valid=3800 Invalid=0
+[3900/4997] Valid=3900 Invalid=0
+[4000/4997] Valid=4000 Invalid=0
+[4100/4997] Valid=4100 Invalid=0
+[4200/4997] Valid=4200 Invalid=0
+[4300/4997] Valid=4300 Invalid=0
+[4400/4997] Valid=4400 Invalid=0
+[4500/4997] Valid=4500 Invalid=0
+[4600/4997] Valid=4600 Invalid=0
+[4700/4997] Valid=4700 Invalid=0
+[4800/4997] Valid=4800 Invalid=0
+[4900/4997] Valid=4900 Invalid=0
+[4997/4997] Valid=4997 Invalid=0
+
+=================================================================
+BIPOLARIS 29 - FINAL MSA SUMMARY
+=================================================================
+Taxa: 29
+Total verified orthogroups: 4997
+Originally recovered MSAs: 3035
+Pending MSAs at start: 1962
+New FAMSA MSAs: 1962
+Reused pending MSAs: 0
+Execution failures: 0
+Final validated MSAs: 4997
+Final invalid MSAs: 0
+Unexpected FASTA files: 0
+Total alignment columns: 2918195
+Total alignment cells: 84627655
+Total gap characters: 10244717
+Overall gap percentage: 12.1056%
+Total ungapped amino acid residues: 74382938
+Expected amino acid residues: 74382938
+Final validation: PASS
+Completed: 2026-12-02 14:54:31.159708
+Original OrthoFinder files unchanged.
+=================================================================
+
+CHUNK 13D SUCCESSFULLY COMPLETED.

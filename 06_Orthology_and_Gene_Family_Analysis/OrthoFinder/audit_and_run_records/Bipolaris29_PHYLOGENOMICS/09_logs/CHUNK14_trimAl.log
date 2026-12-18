@@ -1,0 +1,343 @@
+=================================================================
+BIPOLARIS 29 - TRIMAL ALIGNMENT TRIMMING
+=================================================================
+Started: 2026-12-02 15:11:27.036247
+Taxa: 29
+Orthogroups: 4997
+Method: -automated1
+Workers: 4
+Batch size: 100
+trimAl: /home/govardhan/conda/envs/bipolaris_trimal/bin/trimal
+
+Total batches: 50
+
+===== BATCH 1/50 (100 OGs) =====
+[50/4997] Trimmed=50 Reused=0 Failed=0
+[100/4997] Trimmed=100 Reused=0 Failed=0
+Batch 1: COMPLETE
+
+===== BATCH 2/50 (100 OGs) =====
+[150/4997] Trimmed=150 Reused=0 Failed=0
+[200/4997] Trimmed=200 Reused=0 Failed=0
+Batch 2: COMPLETE
+
+===== BATCH 3/50 (100 OGs) =====
+FAILED: OG0001808 VALIDATION_FAILED Incorrect sequence count
+FAILED: OG0001862 VALIDATION_FAILED Incorrect sequence count
+[250/4997] Trimmed=248 Reused=0 Failed=2
+[300/4997] Trimmed=298 Reused=0 Failed=2
+
+===== BATCH 4/50 (100 OGs) =====
+[350/4997] Trimmed=348 Reused=0 Failed=2
+[400/4997] Trimmed=398 Reused=0 Failed=2
+Batch 4: COMPLETE
+
+===== BATCH 5/50 (100 OGs) =====
+[450/4997] Trimmed=448 Reused=0 Failed=2
+[500/4997] Trimmed=498 Reused=0 Failed=2
+Batch 5: COMPLETE
+
+===== BATCH 6/50 (100 OGs) =====
+[550/4997] Trimmed=548 Reused=0 Failed=2
+[600/4997] Trimmed=598 Reused=0 Failed=2
+Batch 6: COMPLETE
+
+===== BATCH 7/50 (100 OGs) =====
+[650/4997] Trimmed=648 Reused=0 Failed=2
+[700/4997] Trimmed=698 Reused=0 Failed=2
+Batch 7: COMPLETE
+
+===== BATCH 8/50 (100 OGs) =====
+[750/4997] Trimmed=748 Reused=0 Failed=2
+[800/4997] Trimmed=798 Reused=0 Failed=2
+Batch 8: COMPLETE
+
+===== BATCH 9/50 (100 OGs) =====
+[850/4997] Trimmed=848 Reused=0 Failed=2
+[900/4997] Trimmed=898 Reused=0 Failed=2
+Batch 9: COMPLETE
+
+===== BATCH 10/50 (100 OGs) =====
+[950/4997] Trimmed=948 Reused=0 Failed=2
+[1000/4997] Trimmed=998 Reused=0 Failed=2
+Batch 10: COMPLETE
+
+===== BATCH 11/50 (100 OGs) =====
+[1050/4997] Trimmed=1048 Reused=0 Failed=2
+[1100/4997] Trimmed=1098 Reused=0 Failed=2
+Batch 11: COMPLETE
+
+===== BATCH 12/50 (100 OGs) =====
+[1150/4997] Trimmed=1148 Reused=0 Failed=2
+[1200/4997] Trimmed=1198 Reused=0 Failed=2
+Batch 12: COMPLETE
+
+===== BATCH 13/50 (100 OGs) =====
+[1250/4997] Trimmed=1248 Reused=0 Failed=2
+[1300/4997] Trimmed=1298 Reused=0 Failed=2
+Batch 13: COMPLETE
+
+===== BATCH 14/50 (100 OGs) =====
+[1350/4997] Trimmed=1348 Reused=0 Failed=2
+[1400/4997] Trimmed=1398 Reused=0 Failed=2
+Batch 14: COMPLETE
+
+===== BATCH 15/50 (100 OGs) =====
+[1450/4997] Trimmed=1448 Reused=0 Failed=2
+[1500/4997] Trimmed=1498 Reused=0 Failed=2
+Batch 15: COMPLETE
+
+===== BATCH 16/50 (100 OGs) =====
+[1550/4997] Trimmed=1548 Reused=0 Failed=2
+[1600/4997] Trimmed=1598 Reused=0 Failed=2
+Batch 16: COMPLETE
+
+===== BATCH 17/50 (100 OGs) =====
+[1650/4997] Trimmed=1648 Reused=0 Failed=2
+[1700/4997] Trimmed=1698 Reused=0 Failed=2
+Batch 17: COMPLETE
+
+===== BATCH 18/50 (100 OGs) =====
+[1750/4997] Trimmed=1748 Reused=0 Failed=2
+FAILED: OG0003424 VALIDATION_FAILED Incorrect sequence count
+[1800/4997] Trimmed=1797 Reused=0 Failed=3
+
+===== BATCH 19/50 (100 OGs) =====
+[1850/4997] Trimmed=1847 Reused=0 Failed=3
+[1900/4997] Trimmed=1897 Reused=0 Failed=3
+Batch 19: COMPLETE
+
+===== BATCH 20/50 (100 OGs) =====
+[1950/4997] Trimmed=1947 Reused=0 Failed=3
+[2000/4997] Trimmed=1997 Reused=0 Failed=3
+Batch 20: COMPLETE
+
+===== BATCH 21/50 (100 OGs) =====
+[2050/4997] Trimmed=2047 Reused=0 Failed=3
+[2100/4997] Trimmed=2097 Reused=0 Failed=3
+Batch 21: COMPLETE
+
+===== BATCH 22/50 (100 OGs) =====
+[2150/4997] Trimmed=2147 Reused=0 Failed=3
+[2200/4997] Trimmed=2197 Reused=0 Failed=3
+Batch 22: COMPLETE
+
+===== BATCH 23/50 (100 OGs) =====
+[2250/4997] Trimmed=2247 Reused=0 Failed=3
+[2300/4997] Trimmed=2297 Reused=0 Failed=3
+Batch 23: COMPLETE
+
+===== BATCH 24/50 (100 OGs) =====
+[2350/4997] Trimmed=2347 Reused=0 Failed=3
+[2400/4997] Trimmed=2397 Reused=0 Failed=3
+Batch 24: COMPLETE
+
+===== BATCH 25/50 (100 OGs) =====
+[2450/4997] Trimmed=2447 Reused=0 Failed=3
+[2500/4997] Trimmed=2497 Reused=0 Failed=3
+Batch 25: COMPLETE
+
+===== BATCH 26/50 (100 OGs) =====
+[2550/4997] Trimmed=2547 Reused=0 Failed=3
+[2600/4997] Trimmed=2597 Reused=0 Failed=3
+Batch 26: COMPLETE
+
+===== BATCH 27/50 (100 OGs) =====
+[2650/4997] Trimmed=2647 Reused=0 Failed=3
+[2700/4997] Trimmed=2697 Reused=0 Failed=3
+Batch 27: COMPLETE
+
+===== BATCH 28/50 (100 OGs) =====
+[2750/4997] Trimmed=2747 Reused=0 Failed=3
+[2800/4997] Trimmed=2797 Reused=0 Failed=3
+Batch 28: COMPLETE
+
+===== BATCH 29/50 (100 OGs) =====
+[2850/4997] Trimmed=2847 Reused=0 Failed=3
+[2900/4997] Trimmed=2897 Reused=0 Failed=3
+Batch 29: COMPLETE
+
+===== BATCH 30/50 (100 OGs) =====
+[2950/4997] Trimmed=2947 Reused=0 Failed=3
+[3000/4997] Trimmed=2997 Reused=0 Failed=3
+Batch 30: COMPLETE
+
+===== BATCH 31/50 (100 OGs) =====
+[3050/4997] Trimmed=3047 Reused=0 Failed=3
+[3100/4997] Trimmed=3097 Reused=0 Failed=3
+Batch 31: COMPLETE
+
+===== BATCH 32/50 (100 OGs) =====
+[3150/4997] Trimmed=3147 Reused=0 Failed=3
+[3200/4997] Trimmed=3197 Reused=0 Failed=3
+Batch 32: COMPLETE
+
+===== BATCH 33/50 (100 OGs) =====
+[3250/4997] Trimmed=3247 Reused=0 Failed=3
+[3300/4997] Trimmed=3297 Reused=0 Failed=3
+Batch 33: COMPLETE
+
+===== BATCH 34/50 (100 OGs) =====
+[3350/4997] Trimmed=3347 Reused=0 Failed=3
+[3400/4997] Trimmed=3397 Reused=0 Failed=3
+Batch 34: COMPLETE
+
+===== BATCH 35/50 (100 OGs) =====
+[3450/4997] Trimmed=3447 Reused=0 Failed=3
+[3500/4997] Trimmed=3497 Reused=0 Failed=3
+Batch 35: COMPLETE
+
+===== BATCH 36/50 (100 OGs) =====
+[3550/4997] Trimmed=3547 Reused=0 Failed=3
+[3600/4997] Trimmed=3597 Reused=0 Failed=3
+Batch 36: COMPLETE
+
+===== BATCH 37/50 (100 OGs) =====
+[3650/4997] Trimmed=3647 Reused=0 Failed=3
+[3700/4997] Trimmed=3697 Reused=0 Failed=3
+Batch 37: COMPLETE
+
+===== BATCH 38/50 (100 OGs) =====
+[3750/4997] Trimmed=3747 Reused=0 Failed=3
+[3800/4997] Trimmed=3797 Reused=0 Failed=3
+Batch 38: COMPLETE
+
+===== BATCH 39/50 (100 OGs) =====
+[3850/4997] Trimmed=3847 Reused=0 Failed=3
+[3900/4997] Trimmed=3897 Reused=0 Failed=3
+Batch 39: COMPLETE
+
+===== BATCH 40/50 (100 OGs) =====
+[3950/4997] Trimmed=3947 Reused=0 Failed=3
+[4000/4997] Trimmed=3997 Reused=0 Failed=3
+Batch 40: COMPLETE
+
+===== BATCH 41/50 (100 OGs) =====
+[4050/4997] Trimmed=4047 Reused=0 Failed=3
+[4100/4997] Trimmed=4097 Reused=0 Failed=3
+Batch 41: COMPLETE
+
+===== BATCH 42/50 (100 OGs) =====
+[4150/4997] Trimmed=4147 Reused=0 Failed=3
+[4200/4997] Trimmed=4197 Reused=0 Failed=3
+Batch 42: COMPLETE
+
+===== BATCH 43/50 (100 OGs) =====
+[4250/4997] Trimmed=4247 Reused=0 Failed=3
+[4300/4997] Trimmed=4297 Reused=0 Failed=3
+Batch 43: COMPLETE
+
+===== BATCH 44/50 (100 OGs) =====
+[4350/4997] Trimmed=4347 Reused=0 Failed=3
+[4400/4997] Trimmed=4397 Reused=0 Failed=3
+Batch 44: COMPLETE
+
+===== BATCH 45/50 (100 OGs) =====
+[4450/4997] Trimmed=4447 Reused=0 Failed=3
+[4500/4997] Trimmed=4497 Reused=0 Failed=3
+Batch 45: COMPLETE
+
+===== BATCH 46/50 (100 OGs) =====
+[4550/4997] Trimmed=4547 Reused=0 Failed=3
+[4600/4997] Trimmed=4597 Reused=0 Failed=3
+Batch 46: COMPLETE
+
+===== BATCH 47/50 (100 OGs) =====
+[4650/4997] Trimmed=4647 Reused=0 Failed=3
+[4700/4997] Trimmed=4697 Reused=0 Failed=3
+Batch 47: COMPLETE
+
+===== BATCH 48/50 (100 OGs) =====
+[4750/4997] Trimmed=4747 Reused=0 Failed=3
+[4800/4997] Trimmed=4797 Reused=0 Failed=3
+Batch 48: COMPLETE
+
+===== BATCH 49/50 (100 OGs) =====
+[4850/4997] Trimmed=4847 Reused=0 Failed=3
+[4900/4997] Trimmed=4897 Reused=0 Failed=3
+Batch 49: COMPLETE
+
+===== BATCH 50/50 (97 OGs) =====
+[4950/4997] Trimmed=4947 Reused=0 Failed=3
+[4997/4997] Trimmed=4994 Reused=0 Failed=3
+Batch 50: COMPLETE
+
+===== FINAL TRIMMED MSA VALIDATION =====
+[100/4997] Valid=100 Invalid=0
+[200/4997] Valid=200 Invalid=0
+[300/4997] Valid=298 Invalid=2
+[400/4997] Valid=398 Invalid=2
+[500/4997] Valid=498 Invalid=2
+[600/4997] Valid=598 Invalid=2
+[700/4997] Valid=698 Invalid=2
+[800/4997] Valid=798 Invalid=2
+[900/4997] Valid=898 Invalid=2
+[1000/4997] Valid=998 Invalid=2
+[1100/4997] Valid=1098 Invalid=2
+[1200/4997] Valid=1198 Invalid=2
+[1300/4997] Valid=1298 Invalid=2
+[1400/4997] Valid=1398 Invalid=2
+[1500/4997] Valid=1498 Invalid=2
+[1600/4997] Valid=1598 Invalid=2
+[1700/4997] Valid=1698 Invalid=2
+[1800/4997] Valid=1797 Invalid=3
+[1900/4997] Valid=1897 Invalid=3
+[2000/4997] Valid=1997 Invalid=3
+[2100/4997] Valid=2097 Invalid=3
+[2200/4997] Valid=2197 Invalid=3
+[2300/4997] Valid=2297 Invalid=3
+[2400/4997] Valid=2397 Invalid=3
+[2500/4997] Valid=2497 Invalid=3
+[2600/4997] Valid=2597 Invalid=3
+[2700/4997] Valid=2697 Invalid=3
+[2800/4997] Valid=2797 Invalid=3
+[2900/4997] Valid=2897 Invalid=3
+[3000/4997] Valid=2997 Invalid=3
+[3100/4997] Valid=3097 Invalid=3
+[3200/4997] Valid=3197 Invalid=3
+[3300/4997] Valid=3297 Invalid=3
+[3400/4997] Valid=3397 Invalid=3
+[3500/4997] Valid=3497 Invalid=3
+[3600/4997] Valid=3597 Invalid=3
+[3700/4997] Valid=3697 Invalid=3
+[3800/4997] Valid=3797 Invalid=3
+[3900/4997] Valid=3897 Invalid=3
+[4000/4997] Valid=3997 Invalid=3
+[4100/4997] Valid=4097 Invalid=3
+[4200/4997] Valid=4197 Invalid=3
+[4300/4997] Valid=4297 Invalid=3
+[4400/4997] Valid=4397 Invalid=3
+[4500/4997] Valid=4497 Invalid=3
+[4600/4997] Valid=4597 Invalid=3
+[4700/4997] Valid=4697 Invalid=3
+[4800/4997] Valid=4797 Invalid=3
+[4900/4997] Valid=4897 Invalid=3
+[4997/4997] Valid=4994 Invalid=3
+
+=================================================================
+BIPOLARIS 29 - TRIMAL FINAL SUMMARY
+=================================================================
+Taxa: 29
+Trimming method: -automated1
+Input orthogroups: 4997
+New trimmed MSAs: 4994
+Reused trimmed MSAs: 0
+Valid trimmed MSAs: 4994
+Invalid trimmed MSAs: 3
+Execution failures: 3
+Unexpected FASTA files: 0
+Original alignment columns: 2915582
+Trimmed alignment columns: 2447557
+Removed columns: 468025
+Column retention: 83.9475%
+Original gap percentage: 12.0736%
+Trimmed gap percentage: 3.0266%
+Variable sites: 276702
+Parsimony-informative sites: 70925
+OGs retaining less than 50% of columns: 230
+Final validation: FAIL
+Completed: 2026-12-02 15:16:51.784845
+Original untrimmed alignments unchanged.
+=================================================================
+
+CHUNK 14 incomplete. Review failure reports.

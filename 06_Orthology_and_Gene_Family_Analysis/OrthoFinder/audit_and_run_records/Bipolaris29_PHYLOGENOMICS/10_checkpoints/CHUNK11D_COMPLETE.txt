@@ -1,0 +1,27 @@
+=================================================================
+BIPOLARIS 29 - FINAL MEMBERSHIP SUMMARY
+=================================================================
+Taxa: 29
+Input proteins: 308532
+Original listed OGs: 5000
+Original FASTA files: 5000
+Gene-count orthogroups: 13832
+Membership orthogroups: 13832
+Gene-count single-copy OGs: 4997
+Membership single-copy OGs: 4997
+Gene-count disagreements: 0
+Missing protein references: 0
+Verified table single-copy OGs: 4997
+Listed and verified: 4833
+Listed but not verified: 167
+Verified but not listed: 164
+
+EXACT FASTA MEMBERSHIP RESULTS
+DIFFERENT_OG_EXACT_MATCH: 4997
+NO_EXACT_OG_MATCH: 3
+
+Remapped OGs: 4997
+Unique remapping targets: 4997
+Completed: 2026-12-02 14:38:03.979027
+Original OrthoFinder files unchanged.
+=================================================================

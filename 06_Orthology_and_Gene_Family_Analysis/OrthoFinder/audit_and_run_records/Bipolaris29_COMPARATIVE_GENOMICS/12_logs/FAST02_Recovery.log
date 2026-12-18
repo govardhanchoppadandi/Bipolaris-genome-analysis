@@ -1,0 +1,52 @@
+========================================
+FAST02 - SAFE BOOTSTRAP RECOVERY
+========================================
+===== VERIFY PROCESSES =====
+    PID    PPID STAT     ELAPSED COMMAND
+1190789  445898 S+      18:04:21 bash /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/00_scripts/run_all_pending.sh
+1197234 1190789 Rl+     03:46:13 raxml-ng --bootstrap --msa /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/00_input/Bipolaris28_Model_Test.fa --model WAG+FC+I+R3 --bs-trees 50 --bs-metric fbp --bs-write-msa off --threads 4 --workers 1 --seed 804036 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_004
+
+===== SUSPEND MASTER PIPELINE =====
+
+===== SUSPEND RAXML-NG =====
+    PID STAT     ELAPSED COMMAND
+1190789 T+      18:04:23 bash
+1197234 Tl+     03:46:15 raxml-ng
+
+===== PRESERVE BATCH 004 =====
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_004.raxml.bootstraps.TMP' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Batch004_Backup/Bootstrap_004.raxml.bootstraps.TMP'
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_004.raxml.ckp' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Batch004_Backup/Bootstrap_004.raxml.ckp'
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_004.raxml.log' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Batch004_Backup/Bootstrap_004.raxml.log'
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_004.raxml.rba' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Batch004_Backup/Bootstrap_004.raxml.rba'
+
+===== PRESERVE COMPLETED BATCHES =====
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_001.raxml.bootstraps' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_001.raxml.bootstraps'
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/11_checkpoints/Bootstrap_001_PASS.txt' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_001_PASS.txt'
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_002.raxml.bootstraps' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_002.raxml.bootstraps'
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/11_checkpoints/Bootstrap_002_PASS.txt' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_002_PASS.txt'
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_003.raxml.bootstraps' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_003.raxml.bootstraps'
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/11_checkpoints/Bootstrap_003_PASS.txt' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_003_PASS.txt'
+
+===== RECOVERED TREE COUNTS =====
+Bootstrap_001.raxml.bootstraps: 50 trees
+Bootstrap_002.raxml.bootstraps: 50 trees
+Bootstrap_003.raxml.bootstraps: 50 trees
+Batch004 temporary trees: 13
+
+===== RECOVERY CHECKSUMS =====
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Batch004_Backup/Bootstrap_004.raxml.bootstraps.TMP: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Batch004_Backup/Bootstrap_004.raxml.ckp: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Batch004_Backup/Bootstrap_004.raxml.log: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Batch004_Backup/Bootstrap_004.raxml.rba: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_001.raxml.bootstraps: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_001_PASS.txt: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_002.raxml.bootstraps: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_002_PASS.txt: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_003.raxml.bootstraps: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_003_PASS.txt: OK
+
+===== RECOVERY FILES =====
+14M	/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY
+
+FAST02 RECOVERY COMPLETE
+Sun Dec  6 08:09:04 UTC 2026

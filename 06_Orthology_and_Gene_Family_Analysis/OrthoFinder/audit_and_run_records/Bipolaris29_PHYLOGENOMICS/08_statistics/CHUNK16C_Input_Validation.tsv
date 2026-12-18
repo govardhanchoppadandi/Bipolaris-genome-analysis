@@ -1,0 +1,3 @@
+Dataset	Taxa	Partitions	Alignment_Length	Gap_Characters	Nonstandard_Characters	Identical_Taxon_Pairs	Status
+Full_Dataset	29	4997	2449502	2166526	213	1	PASS
+QC_Filtered_Dataset	29	4763	2392065	2111792	210	1	PASS

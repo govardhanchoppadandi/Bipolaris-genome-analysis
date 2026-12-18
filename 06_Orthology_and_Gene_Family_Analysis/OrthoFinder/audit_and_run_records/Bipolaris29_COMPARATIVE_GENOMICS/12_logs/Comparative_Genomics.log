@@ -1,0 +1,11 @@
+===== STAGE 01: ORTHOGROUP MEMBERSHIP AUDIT =====
+{'Genomes': 29, 'Input_proteins': 308532, 'Assigned_proteins': 305585, 'Unassigned_proteins': 2947, 'Orthogroups': 13832, 'Core_orthogroups': 6314, 'Strict_single_copy_orthogroups': 4997, 'Isolate_specific_orthogroups': 58, 'Membership_errors': 0, 'Unassigned_table_disagreements': 0}
+===== STAGE 02: PAN-PROTEOME =====
+===== STAGE 03: ORTHOGROUP MATRICES =====
+===== STAGE 04: PAIRWISE SIMILARITY =====
+===== STAGE 05: COPY-NUMBER VARIATION =====
+===== STAGE 06: EXTENDED ORTHOFINDER AUDIT =====
+===== STAGE 07: ACCUMULATION CURVES =====
+===== FIGURES =====
+Matplotlib unavailable: figures deferred
+TABLE-BASED COMPARATIVE GENOMICS: PASS

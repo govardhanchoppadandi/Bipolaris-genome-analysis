@@ -1,0 +1,15 @@
+BIPOLARIS 29 - CHUNK 16 COMPLETE
+Input taxa: 29
+Nonredundant taxa: 28
+Orthogroups: 4997
+Effective sites: 2449500
+Unique site patterns: 128796
+Estimated memory: 4245 MB
+Predicted difficulty: 0.35
+Candidate model: LG+G4
+Full dataset compatibility: PASS
+QC dataset compatibility: PASS
+Binary alignment: PASS
+Binary alignment SHA256:
+36a7bfa33b9376aa5b093f2650f7af123d676e85277255848ab870c98c1ad8b6  /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/01_parse/Full_LG_G4.raxml.rba
+Completed: Wed Dec  2 15:32:18 UTC 2026

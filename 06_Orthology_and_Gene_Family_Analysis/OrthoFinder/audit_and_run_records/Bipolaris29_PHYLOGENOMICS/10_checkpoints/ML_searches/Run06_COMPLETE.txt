@@ -1,0 +1,10 @@
+BIPOLARIS 29 - ML RUN 06 COMPLETE
+Starting tree: rand{1}
+Seed: 67890
+Threads: 4
+Workers: 1
+Final LogLikelihood: -10307959.027560
+Elapsed time: 1117.709 seconds
+Tree SHA256:
+962caab84c7185ce301127e9d7bf6347f0b0cc8d65b63d842a8afd2f22cdf259  /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/02_ML_Full/Bipolaris29_ML_Run06.raxml.bestTree
+Completed: Thu Dec  3 05:43:41 UTC 2026

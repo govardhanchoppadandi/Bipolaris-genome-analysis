@@ -1,0 +1,23 @@
+BIPOLARIS FINAL PHYLOGENOMICS
+Comparative genomes: 29
+Independently inferred phylogenetic taxa: 28
+Display-only tree labels: 29
+Concatenated orthogroups: 4997
+Effective alignment sites: 2449500
+Model: WAG+FC+I+R3
+Conventional bootstrap replicates: 1000
+SH-aLRT replicates: 1000
+Validated gene trees: 4872
+Excluded gene-tree loci: 125
+FBP validation: PASS
+Independent TBE calculation: PASS
+TBE provenance: TBE calculated independently using the published transfer-distance formula. Software disagreement remains unresolved; original software values excluded.
+SH-aLRT topology validation: PASS
+EBG topology validation: PASS
+gCF numerical validation: PASS
+Bootstrap convergence: Bootstopping test did not converge after 1000 trees
+Biological rooting: unresolved
+Duplicate display placement: not independently inferred
+External-input analyses: not certified by this finalizer
+Original analysis files preserved
+Final support integration: PASS

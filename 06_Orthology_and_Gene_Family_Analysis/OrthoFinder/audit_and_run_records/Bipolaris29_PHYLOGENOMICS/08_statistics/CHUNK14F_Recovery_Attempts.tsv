@@ -1,0 +1,15 @@
+Orthogroup	Method	Status	Message
+OG0001808	-gt 0.8	FAIL	Sequence count=28; Missing=Bipsor_WAI2406
+OG0001808	-gt 0.7	FAIL	Sequence count=28; Missing=Bipsor_WAI2406
+OG0001808	-gt 0.5	FAIL	Sequence count=28; Missing=Bipsor_WAI2406
+OG0001808	-gt 0.3	FAIL	Sequence count=28; Missing=Bipsor_WAI2406
+OG0001808	-gt 0.1	PASS	PASS
+OG0001862	-gt 0.8	FAIL	Sequence count=27; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref
+OG0001862	-gt 0.7	FAIL	Sequence count=27; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref
+OG0001862	-gt 0.5	FAIL	Sequence count=27; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref
+OG0001862	-gt 0.3	FAIL	Sequence count=27; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref
+OG0001862	-gt 0.1	PASS	PASS
+OG0003424	-gt 0.8	FAIL	Sequence count=26; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref,Bipsor__Sacc.__Shoemaker
+OG0003424	-gt 0.7	FAIL	Sequence count=26; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref,Bipsor__Sacc.__Shoemaker
+OG0003424	-gt 0.5	FAIL	Sequence count=26; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref,Bipsor__Sacc.__Shoemaker
+OG0003424	-gt 0.3	PASS	PASS

@@ -1,0 +1,102 @@
+=================================================================
+BIPOLARIS 29 — SINGLE-COPY ALIGNMENT AUDIT
+=================================================================
+Started: 2026-12-02 14:31:02.787984
+Taxa: 29
+Listed records: 5000
+Unique orthogroups: 5000
+Total table orthogroups: 13832
+Core orthogroups: 6314
+Strict single-copy orthogroups: 4997
+[100/5000] Candidates=0 Flagged=100
+[200/5000] Candidates=0 Flagged=200
+[300/5000] Candidates=0 Flagged=300
+[400/5000] Candidates=0 Flagged=400
+[500/5000] Candidates=0 Flagged=500
+[600/5000] Candidates=0 Flagged=600
+[700/5000] Candidates=0 Flagged=700
+[800/5000] Candidates=0 Flagged=800
+[900/5000] Candidates=0 Flagged=900
+[1000/5000] Candidates=0 Flagged=1000
+[1100/5000] Candidates=0 Flagged=1100
+[1200/5000] Candidates=0 Flagged=1200
+[1300/5000] Candidates=0 Flagged=1300
+[1400/5000] Candidates=0 Flagged=1400
+[1500/5000] Candidates=0 Flagged=1500
+[1600/5000] Candidates=0 Flagged=1600
+[1700/5000] Candidates=0 Flagged=1700
+[1800/5000] Candidates=0 Flagged=1800
+[1900/5000] Candidates=0 Flagged=1900
+[2000/5000] Candidates=0 Flagged=2000
+[2100/5000] Candidates=0 Flagged=2100
+[2200/5000] Candidates=0 Flagged=2200
+[2300/5000] Candidates=0 Flagged=2300
+[2400/5000] Candidates=0 Flagged=2400
+[2500/5000] Candidates=0 Flagged=2500
+[2600/5000] Candidates=0 Flagged=2600
+[2700/5000] Candidates=0 Flagged=2700
+[2800/5000] Candidates=0 Flagged=2800
+[2900/5000] Candidates=0 Flagged=2900
+[3000/5000] Candidates=0 Flagged=3000
+[3100/5000] Candidates=0 Flagged=3100
+[3200/5000] Candidates=0 Flagged=3200
+[3300/5000] Candidates=0 Flagged=3300
+[3400/5000] Candidates=0 Flagged=3400
+[3500/5000] Candidates=0 Flagged=3500
+[3600/5000] Candidates=0 Flagged=3600
+[3700/5000] Candidates=0 Flagged=3700
+[3800/5000] Candidates=0 Flagged=3800
+[3900/5000] Candidates=0 Flagged=3900
+[4000/5000] Candidates=0 Flagged=4000
+[4100/5000] Candidates=0 Flagged=4100
+[4200/5000] Candidates=0 Flagged=4200
+[4300/5000] Candidates=0 Flagged=4300
+[4400/5000] Candidates=0 Flagged=4400
+[4500/5000] Candidates=0 Flagged=4500
+[4600/5000] Candidates=0 Flagged=4600
+[4700/5000] Candidates=0 Flagged=4700
+[4800/5000] Candidates=0 Flagged=4800
+[4900/5000] Candidates=0 Flagged=4900
+[5000/5000] Candidates=0 Flagged=5000
+
+=================================================================
+BIPOLARIS 29 — FINAL MSA AUDIT SUMMARY
+=================================================================
+Taxa: 29
+Original list records: 5000
+Unique listed orthogroups: 5000
+Total table orthogroups: 13832
+Core orthogroups: 6314
+Table strict single-copy OGs: 4997
+Listed and table single-copy: 4833
+Listed but not table single-copy: 167
+Table single-copy but not listed: 164
+Candidate existing MSAs: 0
+Flagged existing MSAs: 5000
+
+ORIGINAL FASTA SEQUENCE COUNTS
+29 sequences: 5000 orthogroups
+
+EXPORTED MSA SEQUENCE COUNTS
+28 sequences: 24 orthogroups
+29 sequences: 4973 orthogroups
+30 sequences: 3 orthogroups
+
+INTERNAL MSA SEQUENCE COUNTS
+29 sequences: 4627 orthogroups
+30 sequences: 370 orthogroups
+32 sequences: 3 orthogroups
+
+FAILURE CATEGORIES
+DUPLICATE_TAXA: 149
+MISSING_TAXA: 165
+MSA_COUNT: 27
+SEQUENCE_DIFFERENCE: 5000
+TABLE_NOT_SINGLE_COPY: 167
+
+Report: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/08_statistics/SingleCopy_MSA_Audit.tsv
+Completed: 2026-12-02 14:36:03.014199
+Candidates still require gene-to-taxon validation.
+Original OrthoFinder files unchanged.
+=================================================================
+

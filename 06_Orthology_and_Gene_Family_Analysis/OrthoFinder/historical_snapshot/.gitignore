@@ -1,0 +1,23 @@
+# Do not commit datasets, outputs, credentials, or caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+*.pem
+*.key
+*.faa
+*.fasta
+*.fa
+*.fna
+*.phy
+*.phylip
+*.rba
+*.ckp
+*.TMP
+*.bootstraps
+*.bootstrapMSA.*
+*.log
+Results_*/
+WorkingDirectory/
+InputProteomes/

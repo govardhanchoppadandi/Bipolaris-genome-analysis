@@ -1,0 +1,40 @@
+=================================================================
+BIPOLARIS 29 — FINAL MSA AUDIT SUMMARY
+=================================================================
+Taxa: 29
+Original list records: 5000
+Unique listed orthogroups: 5000
+Total table orthogroups: 13832
+Core orthogroups: 6314
+Table strict single-copy OGs: 4997
+Listed and table single-copy: 4833
+Listed but not table single-copy: 167
+Table single-copy but not listed: 164
+Candidate existing MSAs: 0
+Flagged existing MSAs: 5000
+
+ORIGINAL FASTA SEQUENCE COUNTS
+29 sequences: 5000 orthogroups
+
+EXPORTED MSA SEQUENCE COUNTS
+28 sequences: 24 orthogroups
+29 sequences: 4973 orthogroups
+30 sequences: 3 orthogroups
+
+INTERNAL MSA SEQUENCE COUNTS
+29 sequences: 4627 orthogroups
+30 sequences: 370 orthogroups
+32 sequences: 3 orthogroups
+
+FAILURE CATEGORIES
+DUPLICATE_TAXA: 149
+MISSING_TAXA: 165
+MSA_COUNT: 27
+SEQUENCE_DIFFERENCE: 5000
+TABLE_NOT_SINGLE_COPY: 167
+
+Report: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/08_statistics/SingleCopy_MSA_Audit.tsv
+Completed: 2026-12-02 14:36:03.014199
+Candidates still require gene-to-taxon validation.
+Original OrthoFinder files unchanged.
+=================================================================

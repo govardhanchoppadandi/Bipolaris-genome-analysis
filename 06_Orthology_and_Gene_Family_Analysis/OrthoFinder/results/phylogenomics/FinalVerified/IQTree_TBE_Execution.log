@@ -1,0 +1,20 @@
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Pathology2 (AVX2, FMA3, 11 GB RAM)
+Command: iqtree3 -t /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/Validated_1000_Bootstrap_Trees.nwk -sup /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk --tbe -T 4 --seed 900006 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/TBE_IQTree_Check
+Seed:    900006 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Dec 18 03:55:17 2026
+Kernel:  AVX+FMA - 4 threads (4 CPU cores detected)
+
+Reading tree /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk ...
+unrooted tree detected
+Reading tree(s) file /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/Validated_1000_Bootstrap_Trees.nwk ...
+1000 tree(s) loaded (0 rooted and 1000 unrooted)
+Rescaling split weights by 0.100
+93 splits found
+Creating bootstrap support values...
+Tree with assigned support written to /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/TBE_IQTree_Check.suptree
+Date and Time: Fri Dec 18 03:55:17 2026

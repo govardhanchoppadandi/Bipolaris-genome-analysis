@@ -1,0 +1,1 @@
+Command: /home/govardhan/conda/envs/bipolaris_trimal/bin/trimal -in /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/02_alignments/OG0001862.fa -out /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/09_logs/trimAl_recovery/OG0001862.attempt5.fa -gt 0.1 -fasta

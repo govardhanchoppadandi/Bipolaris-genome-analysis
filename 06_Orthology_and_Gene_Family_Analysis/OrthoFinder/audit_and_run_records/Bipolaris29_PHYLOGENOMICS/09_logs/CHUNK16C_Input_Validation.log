@@ -1,0 +1,48 @@
+=================================================================
+BIPOLARIS 29 - RAXML INPUT VALIDATION
+=================================================================
+Started: 2026-12-02 15:28:39.605940
+
+===== Full_Dataset =====
+FASTA checksum: PASS
+Taxon count: PASS
+Sequence lengths: PASS
+FASTA-PHYLIP equivalence: PASS
+Partition count: 4997
+Partition coverage: 100%
+Partition overlaps: 0
+Partition gaps: 0
+Partition validation: PASS
+Nonstandard characters: 213
+Nonstandard alphabet: {'X': 213}
+Identical taxon pairs: 1
+
+===== QC_Filtered_Dataset =====
+FASTA checksum: PASS
+Taxon count: PASS
+Sequence lengths: PASS
+FASTA-PHYLIP equivalence: PASS
+Partition count: 4763
+Partition coverage: 100%
+Partition overlaps: 0
+Partition gaps: 0
+Partition validation: PASS
+Nonstandard characters: 210
+Nonstandard alphabet: {'X': 210}
+Identical taxon pairs: 1
+
+BIPOLARIS 29 - CHUNK 16C COMPLETE
+Datasets validated: 2
+Taxa per dataset: 29
+Full partitions: 4997
+QC partitions: 4763
+FASTA checksum validation: PASS
+FASTA-PHYLIP equivalence: PASS
+Partition coordinate validation: PASS
+Character audit: COMPLETE
+Identical taxon audit: COMPLETE
+Structural validation: PASS
+RAxML-NG compatibility: PENDING
+Completed: 2026-12-02 15:28:50.765389
+Original supermatrices unchanged.
+

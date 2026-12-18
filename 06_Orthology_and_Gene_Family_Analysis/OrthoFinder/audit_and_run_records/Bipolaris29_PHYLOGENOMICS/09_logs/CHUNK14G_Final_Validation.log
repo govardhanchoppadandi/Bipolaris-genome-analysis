@@ -1,0 +1,102 @@
+=================================================================
+BIPOLARIS 29 - FINAL TRIMMED MSA VALIDATION
+=================================================================
+Started: 2026-12-02 15:20:27.178041
+Taxa: 29
+Orthogroups: 4997
+Recovered trimming failures: 3
+
+===== VALIDATING ALL TRIMMED MSAS =====
+[100/4997] Valid=100 Invalid=0
+[200/4997] Valid=200 Invalid=0
+[300/4997] Valid=300 Invalid=0
+[400/4997] Valid=400 Invalid=0
+[500/4997] Valid=500 Invalid=0
+[600/4997] Valid=600 Invalid=0
+[700/4997] Valid=700 Invalid=0
+[800/4997] Valid=800 Invalid=0
+[900/4997] Valid=900 Invalid=0
+[1000/4997] Valid=1000 Invalid=0
+[1100/4997] Valid=1100 Invalid=0
+[1200/4997] Valid=1200 Invalid=0
+[1300/4997] Valid=1300 Invalid=0
+[1400/4997] Valid=1400 Invalid=0
+[1500/4997] Valid=1500 Invalid=0
+[1600/4997] Valid=1600 Invalid=0
+[1700/4997] Valid=1700 Invalid=0
+[1800/4997] Valid=1800 Invalid=0
+[1900/4997] Valid=1900 Invalid=0
+[2000/4997] Valid=2000 Invalid=0
+[2100/4997] Valid=2100 Invalid=0
+[2200/4997] Valid=2200 Invalid=0
+[2300/4997] Valid=2300 Invalid=0
+[2400/4997] Valid=2400 Invalid=0
+[2500/4997] Valid=2500 Invalid=0
+[2600/4997] Valid=2600 Invalid=0
+[2700/4997] Valid=2700 Invalid=0
+[2800/4997] Valid=2800 Invalid=0
+[2900/4997] Valid=2900 Invalid=0
+[3000/4997] Valid=3000 Invalid=0
+[3100/4997] Valid=3100 Invalid=0
+[3200/4997] Valid=3200 Invalid=0
+[3300/4997] Valid=3300 Invalid=0
+[3400/4997] Valid=3400 Invalid=0
+[3500/4997] Valid=3500 Invalid=0
+[3600/4997] Valid=3600 Invalid=0
+[3700/4997] Valid=3700 Invalid=0
+[3800/4997] Valid=3800 Invalid=0
+[3900/4997] Valid=3900 Invalid=0
+[4000/4997] Valid=4000 Invalid=0
+[4100/4997] Valid=4100 Invalid=0
+[4200/4997] Valid=4200 Invalid=0
+[4300/4997] Valid=4300 Invalid=0
+[4400/4997] Valid=4400 Invalid=0
+[4500/4997] Valid=4500 Invalid=0
+[4600/4997] Valid=4600 Invalid=0
+[4700/4997] Valid=4700 Invalid=0
+[4800/4997] Valid=4800 Invalid=0
+[4900/4997] Valid=4900 Invalid=0
+[4997/4997] Valid=4997 Invalid=0
+
+=================================================================
+BIPOLARIS 29 - FINAL TRIMMING QC SUMMARY
+=================================================================
+Taxa: 29
+Input orthogroups: 4997
+Final valid trimmed MSAs: 4997
+Invalid trimmed MSAs: 0
+Missing FASTA files: 0
+Unexpected FASTA files: 0
+Total aligned sequences: 144913
+
+TRIMMING METHODS
+automated1: 4994
+gt 0.1: 2
+gt 0.3: 1
+
+ALIGNMENT STATISTICS
+Original alignment columns: 2918195
+Trimmed alignment columns: 2449502
+Removed columns: 468693
+Column retention: 83.9389%
+Original gap characters: 10244717
+Trimmed gap characters: 2166526
+Original gap percentage: 12.1056%
+Trimmed gap percentage: 3.0499%
+Variable sites: 276886
+Parsimony-informative sites: 70970
+Constant observed sites: 2172614
+Sites without standard amino acids: 2
+
+QUALITY CONTROL FLAGS
+OGs retaining less than 50%: 230
+Low taxon occupancy records: 5
+OGs with low taxon occupancy: 3
+
+Final validation: PASS
+Completed: 2026-12-02 15:21:20.352980
+No alignments modified during final validation.
+=================================================================
+
+CHUNK 14G SUCCESSFULLY COMPLETED.
+Dataset ready for QC review and concatenation.

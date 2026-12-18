@@ -1,0 +1,25 @@
+=================================================================
+BIPOLARIS 29 - TRIMAL FINAL SUMMARY
+=================================================================
+Taxa: 29
+Trimming method: -automated1
+Input orthogroups: 4997
+New trimmed MSAs: 4994
+Reused trimmed MSAs: 0
+Valid trimmed MSAs: 4994
+Invalid trimmed MSAs: 3
+Execution failures: 3
+Unexpected FASTA files: 0
+Original alignment columns: 2915582
+Trimmed alignment columns: 2447557
+Removed columns: 468025
+Column retention: 83.9475%
+Original gap percentage: 12.0736%
+Trimmed gap percentage: 3.0266%
+Variable sites: 276702
+Parsimony-informative sites: 70925
+OGs retaining less than 50% of columns: 230
+Final validation: FAIL
+Completed: 2026-12-02 15:16:51.784845
+Original untrimmed alignments unchanged.
+=================================================================

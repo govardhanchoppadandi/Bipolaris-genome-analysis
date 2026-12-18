@@ -1,0 +1,4 @@
+Method	Scale_multiplier	Maximum_difference_percentage_points	Status
+Original_RAxML	100	44.77777777777778	DISAGREEMENT
+Recomputed_RAxML	100	44.77777777777778	DISAGREEMENT
+IQTree	1	44.87777777777778	DISAGREEMENT

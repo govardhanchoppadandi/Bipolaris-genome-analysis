@@ -1,0 +1,17 @@
+=================================================================
+BIPOLARIS 29 - MSA RECOVERY SUMMARY
+=================================================================
+Taxa: 29
+Total verified orthogroups: 4997
+Validated existing MSAs: 3035
+Pending new MSAs: 1962
+Recovery percentage: 60.7364%
+
+VALIDATION STATUS COUNTS
+PROTEIN_SEQUENCE_MISMATCH: 1962
+RECOVERED_ORTHOFINDER_MSA: 3035
+
+Output directory: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/02_alignments
+Completed: 2026-12-02 14:49:32.829788
+Original OrthoFinder files unchanged.
+=================================================================

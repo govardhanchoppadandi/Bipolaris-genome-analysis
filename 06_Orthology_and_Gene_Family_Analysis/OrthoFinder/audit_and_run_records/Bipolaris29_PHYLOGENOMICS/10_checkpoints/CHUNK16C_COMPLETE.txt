@@ -1,0 +1,14 @@
+BIPOLARIS 29 - CHUNK 16C COMPLETE
+Datasets validated: 2
+Taxa per dataset: 29
+Full partitions: 4997
+QC partitions: 4763
+FASTA checksum validation: PASS
+FASTA-PHYLIP equivalence: PASS
+Partition coordinate validation: PASS
+Character audit: COMPLETE
+Identical taxon audit: COMPLETE
+Structural validation: PASS
+RAxML-NG compatibility: PENDING
+Completed: 2026-12-02 15:28:50.765389
+Original supermatrices unchanged.

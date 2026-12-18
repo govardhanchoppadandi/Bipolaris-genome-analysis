@@ -1,0 +1,73 @@
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 02-Dec-2026 15:30:28 as follows:
+
+raxml-ng --parse --msa /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/04_concatenated_alignment/Full_Dataset/Bipolaris29_Full_Dataset.fa --model LG+G4 --threads 2 --seed 12345 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/01_parse/Full_LG_G4
+
+Analysis options:
+  run mode: Alignment parsing and compression
+  start tree(s): 
+  random seed: 12345
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 0.100000, brlen-triplet: 1000.000000
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (2 threads), thread pinning: OFF
+
+[00:00:00] Reading alignment from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/04_concatenated_alignment/Full_Dataset/Bipolaris29_Full_Dataset.fa
+[00:00:02] Loaded alignment with 29 taxa and 2449502 sites
+
+WARNING: Fully undetermined columns found: 2
+
+WARNING: Sequences Bipsor_ND90Pr and Bipsor_ND90Pr.ref are exactly identical!
+WARNING: Duplicate sequences found: 1
+
+NOTE: Duplicate sequences were removed, but will be regrafted into the final tree.
+
+NOTE: Reduced alignment (with duplicates and gap-only sites/taxa removed) 
+NOTE: was saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/01_parse/Full_LG_G4.raxml.reduced.phy
+
+Alignment comprises 1 partitions and 128796 patterns
+
+Partition 0: noname
+Model: LG+G4m
+Alignment sites / patterns: 2449500 / 128796
+Gaps: 3.09 %
+Invariant sites: 88.70 %
+
+
+[00:00:04] Adaptive mode: Predicting difficulty of the MSA ...
+[00:00:04] Parallel parsimony: 24 trees with 2 threads
+[00:00:11] Predicted difficulty: 0.35
+
+NOTE: Binary MSA file created: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/01_parse/Full_LG_G4.raxml.rba
+
+
+* Estimated memory requirements                : 4245 MB
+
+* Recommended number of threads / MPI processes: 102
+
+Please note that numbers given above are rough estimates only. 
+Actual memory consumption and parallel performance on your system may differ!
+
+Alignment can be successfully read by RAxML-NG.
+
+
+Execution log saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/01_parse/Full_LG_G4.raxml.log
+
+Analysis started: 02-Dec-2026 15:30:28 / finished: 02-Dec-2026 15:30:39
+
+Elapsed time: 11.878 seconds
+

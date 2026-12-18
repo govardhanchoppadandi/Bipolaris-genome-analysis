@@ -1,0 +1,11 @@
+Metric	Value
+Genomes	29
+Input_proteins	308532
+Assigned_proteins	305585
+Unassigned_proteins	2947
+Orthogroups	13832
+Core_orthogroups	6314
+Strict_single_copy_orthogroups	4997
+Isolate_specific_orthogroups	58
+Membership_errors	0
+Unassigned_table_disagreements	0

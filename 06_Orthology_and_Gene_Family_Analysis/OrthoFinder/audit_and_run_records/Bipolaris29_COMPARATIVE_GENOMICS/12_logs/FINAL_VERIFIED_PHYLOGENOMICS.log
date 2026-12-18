@@ -1,0 +1,287 @@
+================================================
+BIPOLARIS - FINAL PHYLOGENOMICS VALIDATION
+================================================
+Output: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63
+Fri Dec 18 03:55:13 UTC 2026
+===== VERIFY REFERENCE CHECKSUM =====
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk: OK
+===== SAVE SOFTWARE ENVIRONMENT =====
+===== SCRIPT SYNTAX VALIDATION =====
+===== EXECUTE FINAL VALIDATION =====
+===== VALIDATE 1000 BOOTSTRAP TREES =====
+Bootstrap_001: 50 trees PASS
+Bootstrap_002: 50 trees PASS
+Bootstrap_003: 50 trees PASS
+Bootstrap_004: 50 trees PASS
+Bootstrap_005: 50 trees PASS
+Bootstrap_006: 50 trees PASS
+Bootstrap_007: 50 trees PASS
+Bootstrap_008: 50 trees PASS
+Bootstrap_009: 50 trees PASS
+Bootstrap_010: 50 trees PASS
+Bootstrap_011: 50 trees PASS
+Bootstrap_012: 50 trees PASS
+Bootstrap_013: 50 trees PASS
+Bootstrap_014: 50 trees PASS
+Bootstrap_015: 50 trees PASS
+Bootstrap_016: 50 trees PASS
+Bootstrap_017: 50 trees PASS
+Bootstrap_018: 50 trees PASS
+Bootstrap_019: 50 trees PASS
+Bootstrap_020: 50 trees PASS
+Total validated bootstrap trees: 1000
+===== INDEPENDENT FBP AND TBE =====
+Exact FBP calculation: PASS
+Two TBE distance implementations agree: PASS
+TBE mathematical consistency: PASS
+Saved FBP verification: PASS
+Maximum FBP difference: 0.5
+===== RECOMPUTE TBE SUPPORT =====
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 18-Dec-2026 03:55:17 as follows:
+
+raxml-ng --support --tree /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk --bs-trees /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/Validated_1000_Bootstrap_Trees.nwk --bs-metric tbe --threads 4 --seed 900005 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/TBE_Recomputed_RAxML
+
+Analysis options:
+  run mode: Compute bipartition support (Transfer Bootstrap)
+  start tree(s): user
+  random seed: 900005
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+Reading reference tree from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk
+Reference tree size: 28
+
+Reading bootstrap trees from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/Validated_1000_Bootstrap_Trees.nwk
+Loaded 1000 trees with 28 taxa.
+
+Best ML tree with Transfer bootstrap (TBE) support values saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/TBE_Recomputed_RAxML.raxml.supportTBE
+
+Execution log saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/TBE_Recomputed_RAxML.raxml.log
+
+Analysis started: 18-Dec-2026 03:55:17 / finished: 18-Dec-2026 03:55:17
+
+Elapsed time: 0.084 seconds
+
+
+IQ-TREE version 3.1.4 for Linux x86 64-bit built Sep 29 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    Pathology2 (AVX2, FMA3, 11 GB RAM)
+Command: iqtree3 -t /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/Validated_1000_Bootstrap_Trees.nwk -sup /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk --tbe -T 4 --seed 900006 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/TBE_IQTree_Check
+Seed:    900006 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Fri Dec 18 03:55:17 2026
+Kernel:  AVX+FMA - 4 threads (4 CPU cores detected)
+
+Reading tree /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk ...
+unrooted tree detected
+Reading tree(s) file /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/Validated_1000_Bootstrap_Trees.nwk ...
+1000 tree(s) loaded (0 rooted and 1000 unrooted)
+Rescaling split weights by 0.100
+93 splits found
+Creating bootstrap support values...
+Tree with assigned support written to /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/TBE_IQTree_Check.suptree
+Date and Time: Fri Dec 18 03:55:17 2026
+
+Original_RAxML 100 44.77777777777778 DISAGREEMENT
+Recomputed_RAxML 100 44.77777777777778 DISAGREEMENT
+IQTree 1 44.87777777777778 DISAGREEMENT
+TBE provenance: TBE calculated independently using the published transfer-distance formula. Software disagreement remains unresolved; original software values excluded.
+===== SH-aLRT AND EBG =====
+SH_aLRT: PASS
+EBG: PASS
+===== GENE CONCORDANCE VALIDATION =====
+Gene trees: 4872
+gCF cross-validation: 25/25 PASS
+===== FINAL BRANCH SUPPORT TABLE =====
+FBP_1000 tree: PASS
+TBE_1000_Independent tree: PASS
+SH_aLRT_1000 tree: PASS
+EBG tree: PASS
+gCF_4872 tree: PASS
+29-label display tree: PASS
+===== FINAL BOOTSTRAP CONVERGENCE =====
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 18-Dec-2026 03:55:21 as follows:
+
+raxml-ng --bsconverge --bs-trees /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/Validated_1000_Bootstrap_Trees.nwk --bs-cutoff 0.03 --threads 4 --seed 900001 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/Convergence1000
+
+Analysis options:
+  run mode: A posteriori bootstrap convergence test
+  start tree(s): 
+  random seed: 900001
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+Reading bootstrap trees from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/Validated_1000_Bootstrap_Trees.nwk
+Loaded 1000 trees with 28 taxa.
+
+Performing bootstrap convergence assessment using autoMRE stop_criterion
+
+ # trees        avg WRF       avg WRF in %       # perms: wrf <= 3.00 %     converged?  
+      50         25.759              2.061                          911        NO
+     100         41.435              1.657                          908        NO
+     150        112.864              3.010                          564        NO
+     200        128.274              2.565                          664        NO
+     250        190.433              3.047                          528        NO
+     300        353.569              4.714                          159        NO
+     350        456.496              5.217                           78        NO
+     400        361.676              3.617                          360        NO
+     450        322.508              2.867                          488        NO
+     500        251.130              2.009                          658        NO
+     550        608.030              4.422                           90        NO
+     600        611.805              4.079                          204        NO
+     650        612.486              3.769                          316        NO
+     700        730.165              4.172                          169        NO
+     750        818.997              4.368                           49        NO
+     800        825.368              4.127                          123        NO
+     850        912.005              4.292                           37        NO
+     900        758.041              3.369                          249        NO
+     950        634.281              2.671                          419        NO
+    1000        687.647              2.751                          394        NO
+Bootstopping test did not converge after 1000 trees
+
+
+Execution log saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/Convergence1000.raxml.log
+
+Analysis started: 18-Dec-2026 03:55:21 / finished: 18-Dec-2026 03:55:23
+
+Elapsed time: 1.778 seconds
+
+
+Bootstopping test did not converge after 1000 trees
+BIPOLARIS FINAL PHYLOGENOMICS
+Comparative genomes: 29
+Independently inferred phylogenetic taxa: 28
+Display-only tree labels: 29
+Concatenated orthogroups: 4997
+Effective alignment sites: 2449500
+Model: WAG+FC+I+R3
+Conventional bootstrap replicates: 1000
+SH-aLRT replicates: 1000
+Validated gene trees: 4872
+Excluded gene-tree loci: 125
+FBP validation: PASS
+Independent TBE calculation: PASS
+TBE provenance: TBE calculated independently using the published transfer-distance formula. Software disagreement remains unresolved; original software values excluded.
+SH-aLRT topology validation: PASS
+EBG topology validation: PASS
+gCF numerical validation: PASS
+Bootstrap convergence: Bootstopping test did not converge after 1000 trees
+Biological rooting: unresolved
+Duplicate display placement: not independently inferred
+External-input analyses: not certified by this finalizer
+Original analysis files preserved
+Final support integration: PASS
+
+Source evidence checksum manifest created
+===== FINAL RESULT CHECKSUMS =====
+./Bipolaris28_Best_ML.nwk: OK
+./Bipolaris28_Best_Model.txt: OK
+./Bipolaris28_EBG.nwk: OK
+./Bipolaris28_FBP_1000.nwk: OK
+./Bipolaris28_SH_aLRT_1000.nwk: OK
+./Bipolaris28_TBE_1000_Independent.nwk: OK
+./Bipolaris28_gCF_4872.nwk: OK
+./Bipolaris29_Duplicate_Display_Only.nwk: OK
+./Bootstrap_Batch_Validation.tsv: OK
+./Bootstrap_Convergence.log: OK
+./Branch_Support_Comparison.tsv: OK
+./Branch_Support_Summary.tsv: OK
+./Conda_Environment.txt: OK
+./Convergence1000.raxml.log: OK
+./Final_Phylogenomics_Summary.txt: OK
+./IQTree_TBE_Execution.log: OK
+./IQTree_Version.txt: OK
+./RAxML_TBE_Execution.log: OK
+./RAxML_Version.txt: OK
+./Source_SHA256_Manifest.tsv: OK
+./TBE_Branch_Cross_Validation.tsv: OK
+./TBE_IQTree_Check.log: OK
+./TBE_IQTree_Check.suptree: OK
+./TBE_Provenance.txt: OK
+./TBE_Recomputed_RAxML.raxml.log: OK
+./TBE_Recomputed_RAxML.raxml.supportTBE: OK
+./TBE_Software_Audit.tsv: OK
+./Validated_1000_Bootstrap_Trees.nwk: OK
+./finalize_verified_phylogenomics_20261218_035513.py: OK
+===== SAVE COMPLETION CHECKPOINT =====
+
+================================================
+FINAL RESULTS AND CHECKSUM VALIDATION COMPLETE
+================================================
+BIPOLARIS FINAL PHYLOGENOMICS
+Comparative genomes: 29
+Independently inferred phylogenetic taxa: 28
+Display-only tree labels: 29
+Concatenated orthogroups: 4997
+Effective alignment sites: 2449500
+Model: WAG+FC+I+R3
+Conventional bootstrap replicates: 1000
+SH-aLRT replicates: 1000
+Validated gene trees: 4872
+Excluded gene-tree loci: 125
+FBP validation: PASS
+Independent TBE calculation: PASS
+TBE provenance: TBE calculated independently using the published transfer-distance formula. Software disagreement remains unresolved; original software values excluded.
+SH-aLRT topology validation: PASS
+EBG topology validation: PASS
+gCF numerical validation: PASS
+Bootstrap convergence: Bootstopping test did not converge after 1000 trees
+Biological rooting: unresolved
+Duplicate display placement: not independently inferred
+External-input analyses: not certified by this finalizer
+Original analysis files preserved
+Final support integration: PASS
+
+total 1000K
+-rwxrwxrwx 1 govardhan govardhan  893 Dec  4 07:59 Bipolaris28_Best_ML.nwk
+-rwxrwxrwx 1 govardhan govardhan  100 Dec  4 07:59 Bipolaris28_Best_Model.txt
+-rwxrwxrwx 1 govardhan govardhan 1.4K Dec 18 03:55 Bipolaris28_EBG.nwk
+-rwxrwxrwx 1 govardhan govardhan 1.4K Dec 18 03:55 Bipolaris28_FBP_1000.nwk
+-rwxrwxrwx 1 govardhan govardhan 1.4K Dec 18 03:55 Bipolaris28_SH_aLRT_1000.nwk
+-rwxrwxrwx 1 govardhan govardhan 1.4K Dec 18 03:55 Bipolaris28_TBE_1000_Independent.nwk
+-rwxrwxrwx 1 govardhan govardhan 1.4K Dec 18 03:55 Bipolaris28_gCF_4872.nwk
+-rwxrwxrwx 1 govardhan govardhan 1.2K Dec 18 03:55 Bipolaris29_Duplicate_Display_Only.nwk
+-rwxrwxrwx 1 govardhan govardhan 1.8K Dec 18 03:55 Bootstrap_Batch_Validation.tsv
+-rwxrwxrwx 1 govardhan govardhan 3.5K Dec 18 03:55 Bootstrap_Convergence.log
+-rwxrwxrwx 1 govardhan govardhan 3.8K Dec 18 03:55 Branch_Support_Comparison.tsv
+-rwxrwxrwx 1 govardhan govardhan  262 Dec 18 03:55 Branch_Support_Summary.tsv
+-rwxrwxrwx 1 govardhan govardhan  11K Dec 18 03:55 Conda_Environment.txt
+-rwxrwxrwx 1 govardhan govardhan 3.5K Dec 18 03:55 Convergence1000.raxml.log
+-rwxrwxrwx 1 govardhan govardhan  938 Dec 18 03:55 Final_Phylogenomics_Summary.txt
+-rwxrwxrwx 1 govardhan govardhan 1.7K Dec 18 03:55 IQTree_TBE_Execution.log
+-rwxrwxrwx 1 govardhan govardhan  259 Dec 18 03:55 IQTree_Version.txt
+-rwxrwxrwx 1 govardhan govardhan 2.2K Dec 18 03:55 RAxML_TBE_Execution.log
+-rwxrwxrwx 1 govardhan govardhan  509 Dec 18 03:55 RAxML_Version.txt
+-rwxrwxrwx 1 govardhan govardhan 2.8K Dec 18 03:55 SHA256SUMS.txt
+-rwxrwxrwx 1 govardhan govardhan  12K Dec 18 03:55 Source_SHA256_Manifest.tsv
+-rwxrwxrwx 1 govardhan govardhan 3.0K Dec 18 03:55 TBE_Branch_Cross_Validation.tsv
+-rwxrwxrwx 1 govardhan govardhan 1.7K Dec 18 03:55 TBE_IQTree_Check.log
+-rwxrwxrwx 1 govardhan govardhan 1.2K Dec 18 03:55 TBE_IQTree_Check.suptree
+-rwxrwxrwx 1 govardhan govardhan  153 Dec 18 03:55 TBE_Provenance.txt
+-rwxrwxrwx 1 govardhan govardhan 2.2K Dec 18 03:55 TBE_Recomputed_RAxML.raxml.log
+-rwxrwxrwx 1 govardhan govardhan 1.1K Dec 18 03:55 TBE_Recomputed_RAxML.raxml.supportTBE
+-rwxrwxrwx 1 govardhan govardhan  214 Dec 18 03:55 TBE_Software_Audit.tsv
+-rwxrwxrwx 1 govardhan govardhan 873K Dec 18 03:55 Validated_1000_Bootstrap_Trees.nwk
+-rwxrwxrwx 1 govardhan govardhan  19K Dec 18 03:55 finalize_verified_phylogenomics_20261218_035513.py

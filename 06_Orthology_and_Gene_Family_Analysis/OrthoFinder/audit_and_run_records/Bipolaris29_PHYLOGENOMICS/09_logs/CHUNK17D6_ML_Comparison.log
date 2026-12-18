@@ -1,0 +1,44 @@
+======================================================================
+BIPOLARIS 29 - SIX ML SEARCH COMPARISON
+======================================================================
+Run01 | LL=-10307959.027263 | Taxa=29 | Topology=T01 | Time=18.255 min | PASS
+Run02 | LL=-10307959.027437 | Taxa=29 | Topology=T01 | Time=16.829 min | PASS
+Run03 | LL=-10307503.759110 | Taxa=29 | Topology=T02 | Time=22.917 min | PASS
+Run04 | LL=-10307959.027428 | Taxa=29 | Topology=T01 | Time=26.052 min | PASS
+Run05 | LL=-10307959.027823 | Taxa=29 | Topology=T01 | Time=21.582 min | PASS
+Run06 | LL=-10307959.027560 | Taxa=29 | Topology=T01 | Time=18.628 min | PASS
+
+======================================================================
+BIPOLARIS 29 - CHUNK 17D.6 FINAL SUMMARY
+======================================================================
+Validated ML searches: 6
+Parsimony starting trees: 3
+Random starting trees: 3
+Taxa per final tree: 29
+Missing taxa: 0
+Invalid branch lengths: 0
+Tree checksum validation: PASS
+Pairwise comparisons: 15
+Distinct topologies: 2
+Maximum RF distance: 6
+Mean RF distance: 2.000000
+Best ML search: Run03
+Best log-likelihood: -10307503.759110
+Likelihood range: 455.268713
+Best gamma alpha: 0.02013400
+Best AIC: 20615115.518220
+Best BIC: 20615801.933521
+Total runtime seconds: 7455.829
+Total runtime hours: 2.0711
+Average runtime minutes: 20.7106
+Best topology group: T02
+Best tree SHA256: 90e96f93bbc6b5f4715f3be7600ad7a8bb59153db0ef701549c1d8a57cc4dd06
+Best candidate tree: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/08_ML_Comparison/Bipolaris29_Best_LG_G4.nwk
+Original ML search files unchanged.
+Alternative model assessment: PENDING
+Bootstrap support: PENDING
+Final validation: PASS
+Completed: 2026-12-03 05:50:50.953079
+======================================================================
+
+CHUNK 17D.6 SUCCESSFULLY COMPLETED.

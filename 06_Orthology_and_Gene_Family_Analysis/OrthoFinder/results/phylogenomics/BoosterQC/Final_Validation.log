@@ -1,0 +1,41 @@
+===== BOOSTER CROSS-VALIDATION =====
+TBE scale: 100
+Maximum TBE difference: 3.333000000793618e-05
+FBP scale: 100
+Maximum FBP difference: 1.4210854715202004e-14
+===== BOOTSTRAP BATCH STABILITY =====
+B21 All: 45.1 First500: 47.0 Last500: 43.2 Difference: 3.8
+B05 All: 71.0 First500: 72.8 Last500: 69.2 Difference: 3.6
+B19 All: 48.1 First500: 49.8 Last500: 46.4 Difference: 3.4
+B13 All: 94.2 First500: 95.6 Last500: 92.8 Difference: 2.8
+B15 All: 94.4 First500: 95.8 Last500: 93.0 Difference: 2.8
+B18 All: 93.9 First500: 95.2 Last500: 92.6 Difference: 2.6
+B10 All: 75.7 First500: 76.6 Last500: 74.8 Difference: 1.8
+B12 All: 75.7 First500: 76.6 Last500: 74.8 Difference: 1.8
+B09 All: 53.4 First500: 54.2 Last500: 52.6 Difference: 1.6
+B16 All: 85.6 First500: 85.0 Last500: 86.2 Difference: 1.2
+B22 All: 96.2 First500: 95.8 Last500: 96.6 Difference: 0.8
+B14 All: 98.6 First500: 98.8 Last500: 98.4 Difference: 0.4
+B06 All: 99.9 First500: 100.0 Last500: 99.8 Difference: 0.2
+B11 All: 99.5 First500: 99.6 Last500: 99.4 Difference: 0.2
+B23 All: 99.5 First500: 99.6 Last500: 99.4 Difference: 0.2
+B24 All: 99.5 First500: 99.6 Last500: 99.4 Difference: 0.2
+B25 All: 99.5 First500: 99.6 Last500: 99.4 Difference: 0.2
+B01 All: 100.0 First500: 100.0 Last500: 100.0 Difference: 0.0
+B02 All: 100.0 First500: 100.0 Last500: 100.0 Difference: 0.0
+B03 All: 100.0 First500: 100.0 Last500: 100.0 Difference: 0.0
+B04 All: 100.0 First500: 100.0 Last500: 100.0 Difference: 0.0
+B07 All: 100.0 First500: 100.0 Last500: 100.0 Difference: 0.0
+B08 All: 100.0 First500: 100.0 Last500: 100.0 Difference: 0.0
+B17 All: 100.0 First500: 100.0 Last500: 100.0 Difference: 0.0
+B20 All: 100.0 First500: 100.0 Last500: 100.0 Difference: 0.0
+Bootstrap trees: 1000
+Reference branches: 25
+Booster TBE difference: 3.333000000793618e-05
+Booster FBP difference: 1.4210854715202004e-14
+TBE cross-validation: PASS
+FBP cross-validation: PASS
+Batch stability assessment: COMPLETED
+Original bootstrap convergence: NOT CONVERGED
+Original biological results unchanged.
+

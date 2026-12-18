@@ -1,0 +1,39 @@
+=================================================================
+BIPOLARIS 29 - FINAL TRIMMING QC SUMMARY
+=================================================================
+Taxa: 29
+Input orthogroups: 4997
+Final valid trimmed MSAs: 4997
+Invalid trimmed MSAs: 0
+Missing FASTA files: 0
+Unexpected FASTA files: 0
+Total aligned sequences: 144913
+
+TRIMMING METHODS
+automated1: 4994
+gt 0.1: 2
+gt 0.3: 1
+
+ALIGNMENT STATISTICS
+Original alignment columns: 2918195
+Trimmed alignment columns: 2449502
+Removed columns: 468693
+Column retention: 83.9389%
+Original gap characters: 10244717
+Trimmed gap characters: 2166526
+Original gap percentage: 12.1056%
+Trimmed gap percentage: 3.0499%
+Variable sites: 276886
+Parsimony-informative sites: 70970
+Constant observed sites: 2172614
+Sites without standard amino acids: 2
+
+QUALITY CONTROL FLAGS
+OGs retaining less than 50%: 230
+Low taxon occupancy records: 5
+OGs with low taxon occupancy: 3
+
+Final validation: PASS
+Completed: 2026-12-02 15:21:20.352980
+No alignments modified during final validation.
+=================================================================

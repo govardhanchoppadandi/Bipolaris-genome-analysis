@@ -1,0 +1,5 @@
+Failed orthogroups: 3
+Successfully recovered: 3
+Unresolved orthogroups: 0
+Completed: 2026-12-02 15:19:18.479268
+Original alignments unchanged.

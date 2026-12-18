@@ -1,0 +1,1 @@
+ca9c7f97e647b8e14ed10e0204e0fb73c602fdc34b572cd3fd7d2f37200bd423  /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_010.raxml.bootstraps

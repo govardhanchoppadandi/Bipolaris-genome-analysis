@@ -67,8 +67,24 @@ Detailed documentation: [OrthoVenn3](OrthoVenn3/README.md)
 
 ## OrthoFinder
 
-The independent OrthoFinder workflow and associated
-computational resources will be added subsequently.
+The independent OrthoFinder workflow documents comparative genomics
+and phylogenomic analysis of 29 Bipolaris proteomes.
+
+The workflow includes:
+
+- Orthogroup identification and membership validation
+- Core and accessory pan-proteome analysis
+- FAMSA alignment and trimAl filtering
+- Concatenated phylogenomic reconstruction
+- MOOSE substitution-model selection
+- Adaptive maximum-likelihood tree inference
+- 1,000 conventional bootstrap replicates
+- FBP, TBE, SH-aLRT and EBG branch support
+- Gene concordance analysis
+- Gene duplication analysis
+- Quality control and reproducibility documentation
+
+Detailed documentation: [OrthoFinder](OrthoFinder/README.md)
 
 ## Gene-family evolution
 

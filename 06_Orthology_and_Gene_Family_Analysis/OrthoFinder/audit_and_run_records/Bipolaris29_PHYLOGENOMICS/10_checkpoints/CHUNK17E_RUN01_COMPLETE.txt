@@ -1,0 +1,19 @@
+BIPOLARIS - ADAPTIVE ML RUN01
+Model: WAG+FC+I+R3
+Topology optimization: adaptive
+Taxa: 28
+Effective sites: 2449500
+Final LogLikelihood: -10178540.268613
+AIC score: 20357234.537226 / AICc score: 20357234.542130 / BIC score: 20358213.314601
+Free parameters (model + branch lengths): 77
+Elapsed time: 1770.550 seconds
+
+Optimized model:
+WAG+FC+IU{0.612142}+R3{4.527186/0.481521/21.070543}{0.090232/0.902316/0.007452}, noname = 1-2449500
+
+Output checksums:
+2a74bd4cf0e3deab3138e931fa416c133d918451282e4c96cfc515be39de4f63  /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/09_Adaptive_ML_WAG/Bipolaris28_Adaptive_ML_Run01.raxml.bestTree
+159765322e73bde8389f465957d6553ed80e7364d7ef1fe3df9b0fed360cdf99  /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/09_Adaptive_ML_WAG/Bipolaris28_Adaptive_ML_Run01.raxml.bestModel
+Execution status: PASS
+Independent tree validation: PENDING
+Completed: Fri Dec  4 04:40:47 UTC 2026

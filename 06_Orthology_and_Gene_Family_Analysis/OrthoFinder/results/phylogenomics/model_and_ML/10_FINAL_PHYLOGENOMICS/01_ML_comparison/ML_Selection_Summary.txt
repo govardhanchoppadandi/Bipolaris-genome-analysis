@@ -1,0 +1,7 @@
+Best adaptive run: 04
+Best log-likelihood: -10178480.327950
+BIC: 20358093.433275
+Validated searches: 4
+Taxa: 28
+Effective sites: 2449500
+Status: PASS

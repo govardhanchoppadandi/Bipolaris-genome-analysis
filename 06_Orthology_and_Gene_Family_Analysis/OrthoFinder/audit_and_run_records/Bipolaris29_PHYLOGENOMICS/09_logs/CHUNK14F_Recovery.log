@@ -1,0 +1,62 @@
+=================================================================
+BIPOLARIS 29 - FAILED TRIMMING RECOVERY
+=================================================================
+Started: 2026-12-02 15:19:16.259599
+Failed orthogroups: 3
+
+===== RECOVERING OG0001808 =====
+Testing: -gt 0.8
+Rejected: Sequence count=28; Missing=Bipsor_WAI2406
+Testing: -gt 0.7
+Rejected: Sequence count=28; Missing=Bipsor_WAI2406
+Testing: -gt 0.5
+Rejected: Sequence count=28; Missing=Bipsor_WAI2406
+Testing: -gt 0.3
+Rejected: Sequence count=28; Missing=Bipsor_WAI2406
+Testing: -gt 0.1
+Recovery: PASS
+Method: -gt 0.1
+Taxa: 29
+Original columns: 1536
+Recovered columns: 958
+Retention: 62.3698%
+
+===== RECOVERING OG0001862 =====
+Testing: -gt 0.8
+Rejected: Sequence count=27; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref
+Testing: -gt 0.7
+Rejected: Sequence count=27; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref
+Testing: -gt 0.5
+Rejected: Sequence count=27; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref
+Testing: -gt 0.3
+Rejected: Sequence count=27; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref
+Testing: -gt 0.1
+Recovery: PASS
+Method: -gt 0.1
+Taxa: 29
+Original columns: 781
+Recovered columns: 729
+Retention: 93.3419%
+
+===== RECOVERING OG0003424 =====
+Testing: -gt 0.8
+Rejected: Sequence count=26; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref,Bipsor__Sacc.__Shoemaker
+Testing: -gt 0.7
+Rejected: Sequence count=26; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref,Bipsor__Sacc.__Shoemaker
+Testing: -gt 0.5
+Rejected: Sequence count=26; Missing=Bipsor_ND90Pr,Bipsor_ND90Pr.ref,Bipsor__Sacc.__Shoemaker
+Testing: -gt 0.3
+Recovery: PASS
+Method: -gt 0.3
+Taxa: 29
+Original columns: 296
+Recovered columns: 258
+Retention: 87.1622%
+
+Failed orthogroups: 3
+Successfully recovered: 3
+Unresolved orthogroups: 0
+Completed: 2026-12-02 15:19:18.479268
+Original alignments unchanged.
+
+CHUNK 14F SUCCESSFULLY COMPLETED.

@@ -1,0 +1,6 @@
+Command: /home/govardhan/conda/envs/bipolaris_of313/bin/famsa -t 1 /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/01_single_copy_orthologues/OG0005728.fa /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/02_alignments/OG0005728.famsa.tmp
+FAMSA (Fast and Accurate Multiple Sequence Alignment) 
+  version 2.4.1-45c9b2b (2025-05-09)
+  S. Deorowicz, A. Debudaj-Grabysz, A. Gudys
+
+Done!

@@ -1,0 +1,19 @@
+PLOTTING SOFTWARE PASS
+Generating Figure 1
+Figure_1_Phylogenomics COMPLETE
+Generating Figure 2
+Figure_2_Pan_Proteome COMPLETE
+Generating Figure 3
+Figure_3_Orthogroup_Distribution COMPLETE
+Generating Figure 4
+Traceback (most recent call last):
+  File "/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/00_scripts/generate_publication_figures.py", line 536, in <module>
+    b = parse_side(row["Genes 2"])
+  File "/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/00_scripts/generate_publication_figures.py", line 520, in parse_side
+    resolve(g.strip())
+    ~~~~~~~^^^^^^^^^^^
+  File "/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/00_scripts/generate_publication_figures.py", line 514, in resolve
+    raise ValueError(
+        f"Unresolved duplication label: {gene}"
+    )
+ValueError: Unresolved duplication label: nan

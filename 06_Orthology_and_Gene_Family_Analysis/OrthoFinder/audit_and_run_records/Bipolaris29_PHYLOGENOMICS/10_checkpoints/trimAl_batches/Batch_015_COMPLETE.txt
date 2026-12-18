@@ -1,0 +1,3 @@
+Batch: 15
+Orthogroups: 100
+Completed: 2026-12-02 15:12:52.980486

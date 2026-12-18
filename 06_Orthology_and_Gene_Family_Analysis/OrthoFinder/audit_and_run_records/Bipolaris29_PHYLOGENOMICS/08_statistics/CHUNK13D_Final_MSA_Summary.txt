@@ -1,0 +1,23 @@
+=================================================================
+BIPOLARIS 29 - FINAL MSA SUMMARY
+=================================================================
+Taxa: 29
+Total verified orthogroups: 4997
+Originally recovered MSAs: 3035
+Pending MSAs at start: 1962
+New FAMSA MSAs: 1962
+Reused pending MSAs: 0
+Execution failures: 0
+Final validated MSAs: 4997
+Final invalid MSAs: 0
+Unexpected FASTA files: 0
+Total alignment columns: 2918195
+Total alignment cells: 84627655
+Total gap characters: 10244717
+Overall gap percentage: 12.1056%
+Total ungapped amino acid residues: 74382938
+Expected amino acid residues: 74382938
+Final validation: PASS
+Completed: 2026-12-02 14:54:31.159708
+Original OrthoFinder files unchanged.
+=================================================================

@@ -1,0 +1,1 @@
+TBE calculated independently using the published transfer-distance formula. Software disagreement remains unresolved; original software values excluded.

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+*.fasta
+*.faa
+*.fa
+*.fna
+*.phy
+*.rba
+*.ckp
+*.TMP
+*.bootstrapMSA.*

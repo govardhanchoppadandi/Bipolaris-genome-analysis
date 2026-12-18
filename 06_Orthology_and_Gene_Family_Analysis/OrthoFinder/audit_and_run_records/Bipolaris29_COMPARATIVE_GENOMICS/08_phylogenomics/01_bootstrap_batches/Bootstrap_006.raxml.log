@@ -1,0 +1,120 @@
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 07-Dec-2026 13:01:28 as follows:
+
+raxml-ng --bootstrap --msa /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/00_input/Bipolaris28_Model_Test.fa --model WAG+FC+I+R3 --bs-trees 50 --bs-metric fbp --bs-write-msa off --threads 4 --workers 1 --seed 806054 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_006
+
+Analysis options:
+  run mode: Bootstrapping (adaptive) (Felsenstein Bootstrap)
+  start tree(s): 
+  bootstrap replicates: parsimony (50)
+  random seed: 806054
+  tip-inner: OFF
+  pattern compression: ON
+  per-rate scalers: OFF
+  site repeats: ON
+  logLH epsilon: general: 10.000000, brlen-triplet: 1000.000000
+  stopping rule: OFF
+  fast spr radius: AUTO
+  spr subtree cutoff: 1.000000
+  fast CLV updates: ON
+  branch lengths: proportional (ML estimate, algorithm: NR-FAST)
+  FreeRate optimization method: AUTO
+  SIMD kernels: AVX2
+  parallelization: PTHREADS (4 threads), thread pinning: OFF
+
+[00:00:00] Reading alignment from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/00_input/Bipolaris28_Model_Test.fa
+[00:00:02] Loaded alignment with 28 taxa and 2449500 sites
+
+Alignment comprises 1 partitions and 128796 patterns
+
+Partition 0: noname
+Model: WAG+FC+I+R3
+Alignment sites / patterns: 2449500 / 128796
+Gaps: 3.09 %
+Invariant sites: 88.70 %
+
+
+[00:00:03] Adaptive mode: Predicting difficulty of the MSA ...
+[00:00:03] Parallel parsimony: 24 trees with 4 threads
+[00:00:09] Predicted difficulty: 0.33
+
+NOTE: Binary MSA file created: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_006.raxml.rba
+
+Parallelization scheme: 1 worker(s) x 4 thread(s)
+
+Parallel reduction/worker buffer size: 1 KB  / 0 KB
+
+[00:00:40] Data distribution: max. partitions/sites/weight per thread: 1 / 32199 / 1931940
+[00:00:40] Data distribution: max. searches per worker: 50
+[00:00:40] Starting bootstrapping analysis with 50 replicates.
+
+[00:20:05] Bootstrap tree #1, logLikelihood: -10176946.740933
+[00:36:48] Bootstrap tree #2, logLikelihood: -10181762.432009
+[00:54:57] Bootstrap tree #3, logLikelihood: -10181198.737331
+[01:16:56] Bootstrap tree #4, logLikelihood: -10175045.341232
+[01:42:20] Bootstrap tree #5, logLikelihood: -10178061.560968
+[01:56:07] Bootstrap tree #6, logLikelihood: -10173334.991504
+[02:15:07] Bootstrap tree #7, logLikelihood: -10170169.232494
+[02:37:15] Bootstrap tree #8, logLikelihood: -10167078.321618
+[02:55:32] Bootstrap tree #9, logLikelihood: -10173851.489667
+[03:16:50] Bootstrap tree #10, logLikelihood: -10183731.571180
+[03:29:57] Bootstrap tree #11, logLikelihood: -10180019.477408
+[03:53:13] Bootstrap tree #12, logLikelihood: -10182115.129735
+[04:06:58] Bootstrap tree #13, logLikelihood: -10179112.643421
+[04:21:14] Bootstrap tree #14, logLikelihood: -10176704.685435
+[04:36:39] Bootstrap tree #15, logLikelihood: -10186756.570968
+[04:52:50] Bootstrap tree #16, logLikelihood: -10180365.129449
+[05:10:55] Bootstrap tree #17, logLikelihood: -10176982.946827
+[05:28:57] Bootstrap tree #18, logLikelihood: -10183681.603480
+[05:41:48] Bootstrap tree #19, logLikelihood: -10174096.407195
+[05:57:47] Bootstrap tree #20, logLikelihood: -10195915.901009
+[06:08:53] Bootstrap tree #21, logLikelihood: -10197145.930263
+[06:19:38] Bootstrap tree #22, logLikelihood: -10175378.076861
+[06:26:58] Bootstrap tree #23, logLikelihood: -10179483.674640
+[06:38:55] Bootstrap tree #24, logLikelihood: -10169392.071436
+[06:59:44] Bootstrap tree #25, logLikelihood: -10177435.232299
+[07:12:29] Bootstrap tree #26, logLikelihood: -10173987.442907
+[07:30:30] Bootstrap tree #27, logLikelihood: -10172293.170789
+[07:46:39] Bootstrap tree #28, logLikelihood: -10179624.345066
+[08:05:27] Bootstrap tree #29, logLikelihood: -10182410.104568
+[08:15:02] Bootstrap tree #30, logLikelihood: -10196963.613195
+[08:27:27] Bootstrap tree #31, logLikelihood: -10185746.120273
+[08:45:52] Bootstrap tree #32, logLikelihood: -10182210.000056
+[09:01:49] Bootstrap tree #33, logLikelihood: -10173422.036144
+[09:19:21] Bootstrap tree #34, logLikelihood: -10181360.823253
+[09:39:57] Bootstrap tree #35, logLikelihood: -10172938.299223
+[09:59:17] Bootstrap tree #36, logLikelihood: -10180043.996852
+[10:16:12] Bootstrap tree #37, logLikelihood: -10188995.865066
+[10:32:50] Bootstrap tree #38, logLikelihood: -10180298.435536
+[10:47:02] Bootstrap tree #39, logLikelihood: -10179003.824981
+[10:59:16] Bootstrap tree #40, logLikelihood: -10185355.490096
+[11:14:24] Bootstrap tree #41, logLikelihood: -10171134.978298
+[11:30:01] Bootstrap tree #42, logLikelihood: -10183973.419432
+[11:43:51] Bootstrap tree #43, logLikelihood: -10180558.600269
+[11:54:54] Bootstrap tree #44, logLikelihood: -10177050.328050
+[12:14:02] Bootstrap tree #45, logLikelihood: -10181834.928777
+[12:27:42] Bootstrap tree #46, logLikelihood: -10187947.533270
+[12:41:34] Bootstrap tree #47, logLikelihood: -10170473.215032
+[13:02:33] Bootstrap tree #48, logLikelihood: -10183458.373958
+[13:17:54] Bootstrap tree #49, logLikelihood: -10163473.145310
+[13:30:56] Bootstrap tree #50, logLikelihood: -10177447.911333
+
+Bootstrap trees saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_006.raxml.bootstraps
+Bootstrap replicate MSAs saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_006.raxml.bootstrapMSA.1.phy  ... 
+                                   /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_006.raxml.bootstrapMSA.50.phy
+
+Execution log saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/01_bootstrap_batches/Bootstrap_006.raxml.log
+
+Analysis started: 07-Dec-2026 13:01:28 / finished: 08-Dec-2026 02:32:42
+
+Elapsed time: 48673.999 seconds
+

@@ -1,0 +1,29 @@
+==================================================
+BIPOLARIS - MOOSE MODEL SELECTION
+==================================================
+Software: RAxML-NG 2.0.3
+Selection method: MOOSE
+Criterion: BIC
+Taxa: 28
+Orthogroups: 4997
+Effective sites: 2449500
+Unique patterns: 128796
+Initial candidate models: 60
+Evaluated models: 15
+Best model: WAG+FC+I+R3
+LogLikelihood: -10178595.638349
+BIC: 20358324.054072
+Runtime seconds: 7355.764
+
+Optimized model parameters:
+WAG+FC+I+R3, noname = 1-2449500
+
+Output checksums:
+7efb07d6c127fc38861db24b24831409e504a7fd82e57999a8ca5fa2e3805b6e  /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/04_MOOSE_2026/Bipolaris_MOOSE.raxml.moose.bestModel
+d8f367f80d6d8bacf5b5f08e73c911436b9efe371ecfe68c518f161df349e87e  /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/04_MOOSE_2026/Bipolaris_MOOSE.raxml.moose.json
+a1b611eaf89111c281b77e32531116b3d7193cc9b9e4c634a6307361623e61c3  /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/04_MOOSE_2026/Bipolaris_MOOSE.raxml.rba
+
+Output file validation: PASS
+Original results unchanged.
+Checkpoint recovered: Fri Dec  4 04:10:32 UTC 2026
+==================================================

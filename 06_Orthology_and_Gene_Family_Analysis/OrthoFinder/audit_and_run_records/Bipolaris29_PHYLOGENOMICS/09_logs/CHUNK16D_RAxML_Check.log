@@ -1,0 +1,53 @@
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 02-Dec-2026 15:28:57 as follows:
+
+raxml-ng --check --msa /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/04_concatenated_alignment/Full_Dataset/Bipolaris29_Full_Dataset.fa --model LG+G4 --threads 2 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/00_validation/Full_LG_G4
+
+Analysis options:
+  run mode: Alignment validation
+  start tree(s): 
+  random seed: 1796225337
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (2 threads), thread pinning: OFF
+
+[00:00:00] Reading alignment from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/04_concatenated_alignment/Full_Dataset/Bipolaris29_Full_Dataset.fa
+[00:00:02] Loaded alignment with 29 taxa and 2449502 sites
+
+WARNING: Fully undetermined columns found: 2
+
+WARNING: Sequences Bipsor_ND90Pr and Bipsor_ND90Pr.ref are exactly identical!
+WARNING: Duplicate sequences found: 1
+
+NOTE: Duplicate sequences were kept for the tree search.
+
+NOTE: Reduced alignment (with duplicates and gap-only sites/taxa removed) 
+NOTE: was saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/00_validation/Full_LG_G4.raxml.reduced.phy
+
+Alignment comprises 1 partitions and 2449500 sites
+
+Partition 0: noname
+Model: LG+G4m
+Alignment sites: 2449500
+Gaps: 3.05 %
+Invariant sites: 88.70 %
+
+
+
+Alignment can be successfully read by RAxML-NG.
+
+
+Execution log saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/00_validation/Full_LG_G4.raxml.log
+
+Analysis started: 02-Dec-2026 15:28:57 / finished: 02-Dec-2026 15:29:03
+
+Elapsed time: 6.157 seconds
+

@@ -1,0 +1,3 @@
+Dataset	Taxa	Orthogroups	Alignment_Length	Alignment_Cells	Gap_Characters	Gap_Percentage	Variable_Sites	Parsimony_Informative_Sites	Constant_Observed_Sites	No_Standard_AA_Sites	Status
+Full_Dataset	29	4997	2449502	71035558	2166526	3.049918	276886	70970	2172614	2	PASS
+QC_Filtered_Dataset	29	4763	2392065	69369885	2111792	3.044249	269554	68956	2122509	2	PASS

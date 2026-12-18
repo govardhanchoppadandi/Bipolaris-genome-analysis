@@ -1,0 +1,18 @@
+BIPOLARIS - MODEL EVALUATION COMPLETE
+Model: LG+G4
+Model ID: 01_LG_G4
+Taxa: 28
+Alignment sites: 2449500
+Threads: 4
+Fixed topology: Run03
+Final LogLikelihood: -10307503.759064
+AIC score: 20615115.518128 / AICc score: 20615115.520553 / BIC score: 20615801.933430
+Free parameters (model + branch lengths): 54
+Elapsed time: 26.721 seconds
+Optimized model:
+LG+G4m{0.020134}, noname = 1-2449500
+Output checksums:
+1eea15993abacd23c6df60128c8e0bba6641c2176b2f52d1a04b70345d91c980  /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/01_evaluation/01_LG_G4.raxml.bestTree
+d0bd98783cfce867097bd8c0f10432a2b1292767d8a7e6c5237c4f2a40393368  /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/07_Model_Comparison/01_evaluation/01_LG_G4.raxml.bestModel
+Execution status: PASS
+Completed: Thu Dec  3 09:11:57 UTC 2026

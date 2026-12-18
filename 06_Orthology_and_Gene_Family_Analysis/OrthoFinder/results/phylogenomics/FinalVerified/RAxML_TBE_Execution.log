@@ -1,0 +1,35 @@
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 18-Dec-2026 03:55:17 as follows:
+
+raxml-ng --support --tree /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk --bs-trees /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/Validated_1000_Bootstrap_Trees.nwk --bs-metric tbe --threads 4 --seed 900005 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/TBE_Recomputed_RAxML
+
+Analysis options:
+  run mode: Compute bipartition support (Transfer Bootstrap)
+  start tree(s): user
+  random seed: 900005
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+Reading reference tree from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk
+Reference tree size: 28
+
+Reading bootstrap trees from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/Validated_1000_Bootstrap_Trees.nwk
+Loaded 1000 trees with 28 taxa.
+
+Best ML tree with Transfer bootstrap (TBE) support values saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/TBE_Recomputed_RAxML.raxml.supportTBE
+
+Execution log saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/07_final_trees/FinalVerified_UFuH63/TBE_Recomputed_RAxML.raxml.log
+
+Analysis started: 18-Dec-2026 03:55:17 / finished: 18-Dec-2026 03:55:17
+
+Elapsed time: 0.084 seconds
+

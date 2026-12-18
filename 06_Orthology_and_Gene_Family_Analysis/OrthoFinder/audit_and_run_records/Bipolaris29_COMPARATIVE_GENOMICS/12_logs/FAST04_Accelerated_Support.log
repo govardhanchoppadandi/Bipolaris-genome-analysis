@@ -1,0 +1,212 @@
+========================================
+FAST04 - ACCELERATED BRANCH SUPPORT
+========================================
+
+===== 1. VERIFY RECOVERY CHECKSUMS =====
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Batch004_Backup/Bootstrap_004.raxml.bootstraps.TMP: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Batch004_Backup/Bootstrap_004.raxml.ckp: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Batch004_Backup/Bootstrap_004.raxml.log: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Batch004_Backup/Bootstrap_004.raxml.rba: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_001.raxml.bootstraps: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_001_PASS.txt: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_002.raxml.bootstraps: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_002_PASS.txt: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_003.raxml.bootstraps: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/00_FAST_RECOVERY/Completed_Batches/Bootstrap_003_PASS.txt: OK
+
+===== 2. VALIDATE RECOVERED TREES =====
+Bootstrap_001.raxml.bootstraps 50 PASS
+Bootstrap_002.raxml.bootstraps 50 PASS
+Bootstrap_003.raxml.bootstraps 50 PASS
+Bootstrap_004.raxml.bootstraps.TMP 13 PASS
+Validated bootstrap trees: 163
+Reference taxa: 28
+Output: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/01_recovered/Recovered_163_Bootstraps.nwk
+TREE VALIDATION: PASS
+
+===== 3. BOOTSTRAP CONVERGENCE =====
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 06-Dec-2026 08:09:50 as follows:
+
+raxml-ng --bsconverge --bs-trees /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/01_recovered/Recovered_163_Bootstraps.nwk --bs-cutoff 0.03 --seed 900001 --threads 4 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/02_convergence/Recovered163
+
+Analysis options:
+  run mode: A posteriori bootstrap convergence test
+  start tree(s): 
+  random seed: 900001
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+Reading bootstrap trees from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/01_recovered/Recovered_163_Bootstraps.nwk
+Loaded 163 trees with 28 taxa.
+
+Performing bootstrap convergence assessment using autoMRE stop_criterion
+
+ # trees        avg WRF       avg WRF in %       # perms: wrf <= 3.00 %     converged?  
+      50         25.759              2.061                          911        NO
+     100         41.435              1.657                          908        NO
+     150        112.864              3.010                          564        NO
+     163        124.326              3.051                          620        NO
+Bootstopping test did not converge after 163 trees
+
+
+Execution log saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/02_convergence/Recovered163.raxml.log
+
+Analysis started: 06-Dec-2026 08:09:50 / finished: 06-Dec-2026 08:09:50
+
+Elapsed time: 0.131 seconds
+
+
+===== 4. FELSENSTEIN BOOTSTRAP SUPPORT =====
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 06-Dec-2026 08:09:50 as follows:
+
+raxml-ng --support --tree /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk --bs-trees /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/01_recovered/Recovered_163_Bootstraps.nwk --bs-metric fbp --threads 4 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/03_support/Bipolaris_FBP163
+
+Analysis options:
+  run mode: Compute bipartition support (Felsenstein Bootstrap)
+  start tree(s): user
+  random seed: 1796544590
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+Reading reference tree from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk
+Reference tree size: 28
+
+Reading bootstrap trees from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/01_recovered/Recovered_163_Bootstraps.nwk
+Loaded 163 trees with 28 taxa.
+
+Best ML tree with Felsenstein bootstrap (FBP) support values saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/03_support/Bipolaris_FBP163.raxml.support
+
+Execution log saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/03_support/Bipolaris_FBP163.raxml.log
+
+Analysis started: 06-Dec-2026 08:09:50 / finished: 06-Dec-2026 08:09:50
+
+Elapsed time: 0.069 seconds
+
+
+===== 5. TRANSFER BOOTSTRAP EXPECTATION =====
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 06-Dec-2026 08:09:50 as follows:
+
+raxml-ng --support --tree /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk --bs-trees /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/01_recovered/Recovered_163_Bootstraps.nwk --bs-metric tbe --threads 4 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/03_support/Bipolaris_TBE163
+
+Analysis options:
+  run mode: Compute bipartition support (Transfer Bootstrap)
+  start tree(s): user
+  random seed: 1796544590
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+Reading reference tree from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk
+Reference tree size: 28
+
+Reading bootstrap trees from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/01_recovered/Recovered_163_Bootstraps.nwk
+Loaded 163 trees with 28 taxa.
+
+Best ML tree with Transfer bootstrap (TBE) support values saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/03_support/Bipolaris_TBE163.raxml.supportTBE
+
+Execution log saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/03_support/Bipolaris_TBE163.raxml.log
+
+Analysis started: 06-Dec-2026 08:09:50 / finished: 06-Dec-2026 08:09:48
+
+Elapsed time: -2.448 seconds
+
+
+===== 6. RECOVER EXISTING FAST SUPPORT =====
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/10_FINAL_PHYLOGENOMICS/02_reference_tree/Best_ML.nwk' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/04_final/Bipolaris28_Best_ML.nwk'
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/11_FAST_PHYLOGENOMICS/07_final_results/Bipolaris28_Best_Model.txt' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/04_final/Bipolaris28_Best_Model.txt'
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/11_FAST_PHYLOGENOMICS/07_final_results/Bipolaris_EBG.raxml.supportEBG' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/04_final/Bipolaris_EBG.raxml.supportEBG'
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_PHYLOGENOMICS/06_raxml/11_FAST_PHYLOGENOMICS/07_final_results/Bipolaris_SH.raxml.supportSH' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/04_final/Bipolaris_SH.raxml.supportSH'
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/03_support/Bipolaris_FBP163.raxml.support' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/04_final/Bipolaris_FBP163.raxml.support'
+'/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/01_recovered/Recovered_163_Bootstraps.nwk' -> '/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/04_final/Recovered_163_Bootstraps.nwk'
+
+===== 7. CONVERGENCE RESULT =====
+
+RAxML-NG v. 2.0.3 released on 03.09.2026 by The Exelixis Lab.
+Developed by: Oleksiy M. Kozlov and Alexandros Stamatakis.
+Contributors: Diego Darriba, Tomas Flouri, Benoit Morel, Sarah Lutteropp, Ben Bettisworth,
+              Julia Haag, Anastasis Togkousidis, Julius Wiegert, Christoph Stelz.
+Latest version: https://codeberg.org/amkozlov/raxml-ng
+Questions/problems/suggestions? Please visit: https://groups.google.com/forum/#!forum/raxml
+
+System: 13th Gen Intel(R) Core(TM) i5-13420H, 2 cores, 11 GB RAM
+
+RAxML-NG was called at 06-Dec-2026 08:09:50 as follows:
+
+raxml-ng --bsconverge --bs-trees /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/01_recovered/Recovered_163_Bootstraps.nwk --bs-cutoff 0.03 --seed 900001 --threads 4 --prefix /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/02_convergence/Recovered163
+
+Analysis options:
+  run mode: A posteriori bootstrap convergence test
+  start tree(s): 
+  random seed: 900001
+  SIMD kernels: AVX2
+  parallelization: coarse-grained (auto), PTHREADS (4 threads), thread pinning: OFF
+
+Reading bootstrap trees from file: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/01_recovered/Recovered_163_Bootstraps.nwk
+Loaded 163 trees with 28 taxa.
+
+Performing bootstrap convergence assessment using autoMRE stop_criterion
+
+ # trees        avg WRF       avg WRF in %       # perms: wrf <= 3.00 %     converged?  
+      50         25.759              2.061                          911        NO
+     100         41.435              1.657                          908        NO
+     150        112.864              3.010                          564        NO
+     163        124.326              3.051                          620        NO
+Bootstopping test did not converge after 163 trees
+
+
+Execution log saved to: /mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/02_convergence/Recovered163.raxml.log
+
+Analysis started: 06-Dec-2026 08:09:50 / finished: 06-Dec-2026 08:09:50
+
+Elapsed time: 0.131 seconds
+
+
+===== 8. FINAL FILE CHECKSUMS =====
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/04_final/Bipolaris28_Best_ML.nwk: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/04_final/Bipolaris28_Best_Model.txt: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/04_final/Bipolaris_EBG.raxml.supportEBG: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/04_final/Bipolaris_FBP163.raxml.support: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/04_final/Bipolaris_SH.raxml.supportSH: OK
+/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/09_ACCELERATED_SUPPORT/04_final/Recovered_163_Bootstraps.nwk: OK
+
+===== 9. FINAL RESULTS =====
+total 160K
+-rwxrwxrwx 1 govardhan govardhan  893 Dec  6  2026 Bipolaris28_Best_ML.nwk
+-rwxrwxrwx 1 govardhan govardhan  100 Dec  6  2026 Bipolaris28_Best_Model.txt
+-rwxrwxrwx 1 govardhan govardhan  949 Dec  6  2026 Bipolaris_EBG.raxml.supportEBG
+-rwxrwxrwx 1 govardhan govardhan  952 Dec  6  2026 Bipolaris_FBP163.raxml.support
+-rwxrwxrwx 1 govardhan govardhan  966 Dec  6  2026 Bipolaris_SH.raxml.supportSH
+-rwxrwxrwx 1 govardhan govardhan 141K Dec  6  2026 Recovered_163_Bootstraps.nwk
+
+========================================
+FAST04 COMPLETE
+========================================

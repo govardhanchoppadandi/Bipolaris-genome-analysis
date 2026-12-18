@@ -1,0 +1,43 @@
+# Concordance factor statistics
+# This file can be read in MS Excel or in R with command:
+#   tab=read.table('/mnt/d/Bipolaris_genomes/ORTHOFINDER/Bipolaris29_COMPARATIVE_GENOMICS/08_phylogenomics/06_gCF/Unrooted_GCF_DaTxDl/Bipolaris_gCF.cf.stat',header=TRUE)
+# Columns are tab-separated with following meaning:
+#   ID: Branch ID
+#   gCF: Gene concordance factor (=gCF_N/gN %)
+#   gCF_N: Number of trees concordant with the branch
+#   gDF1: Gene discordance factor for NNI-1 branch (=gDF1_N/gN %)
+#   gDF1_N: Number of trees concordant with NNI-1 branch
+#   gDF2: Gene discordance factor for NNI-2 branch (=gDF2_N/gN %)
+#   gDF2_N: Number of trees concordant with NNI-2 branch
+#   gDFP: Gene discordance factor due to polyphyly (=gDFP_N/gN %)
+#   gDFP_N: Number of trees decisive but discordant due to polyphyly
+#   gN: Number of trees decisive for the branch
+#   Label: Existing branch label
+#   Length: Branch length
+# *NOTE*: (gCF+gDF1+gDF2+gDFP) = 100% and (gCF_N+gDF1_N+gDF2_N+gDFP_N) = gN
+ID	gCF	gCF_N	gDF1	gDF1_N	gDF2	gDF2_N	gDFP	gDFP_N	gN	Label	Length
+29	0.06	3	0.96	47	0.39	19	98.58	4803	4872		8.5e-05
+30	0.99	48	0	0	0.12	6	98.89	4818	4872		0.000505
+31	0	0	0	0	0	0	100	4872	4872		0.000276
+32	0	0	0	0	0	0	100	4872	4872		0.000255
+33	0.45	22	0	0	0	0	99.55	4850	4872		0.000304
+34	0	0	0	0	0.1	5	99.9	4867	4872		7.1e-05
+35	0	0	0.08	4	0	0	99.92	4868	4872		0.000185
+36	0	0	0	0	0	0	100	4872	4872		0.000218
+37	0.78	38	0	0	0	0	99.22	4834	4872		0.00017
+38	0	0	0.12	6	0	0	99.88	4866	4872		0.000112
+39	0.45	22	0	0	0.02	1	99.53	4849	4872		0.000137
+40	0.02	1	0	0	0.08	4	99.9	4867	4872		0.000163
+41	0.53	26	0.06	3	0.1	5	99.3	4838	4872		0.000215
+42	4.7	229	0.33	16	0.29	14	94.68	4613	4872		0.000624
+43	4.37	213	0.1	5	0.1	5	95.42	4649	4872		0.000388
+44	7.29	355	0.08	4	0.06	3	92.57	4510	4872		0.001826
+45	7.57	369	0.08	4	0.02	1	92.32	4498	4872		0.001817
+46	2.5	122	2.52	123	0.96	47	94.01	4580	4872		0.002552
+47	0.74	36	2.28	111	0.82	40	96.16	4685	4872		0.000857
+48	0.45	22	0.49	24	0.31	15	98.75	4811	4872		0.000916
+49	2.03	99	0.21	10	0.27	13	97.5	4750	4872		0.000775
+50	0.53	26	0.23	11	0.27	13	98.97	4822	4872		0.000767
+51	0.9	44	0.35	17	2.09	102	96.65	4709	4872		0.00062
+52	3.35	163	2.26	110	1.91	93	92.49	4506	4872		0.001603
+53	30.01	1462	1.25	61	1.79	87	66.95	3262	4872		0.014617
