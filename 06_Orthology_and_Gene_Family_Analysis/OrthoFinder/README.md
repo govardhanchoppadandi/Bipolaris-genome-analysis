@@ -151,6 +151,20 @@ These limitations are retained explicitly.
 - [Booster validation](results/phylogenomics/BoosterQC/)
 - [Final scientific limitations](docs/FINAL_RESULTS_AND_LIMITATIONS.md)
 
+
+## Complete workflow, methodology and scientific justification
+
+The complete analysis methodology documents the original workflow,
+recorded commands, software parameters, scientific rationale,
+quality-control procedures, model-selection results, bootstrap
+validation, gene-concordance recovery and reproducibility evidence.
+
+**Detailed documentation:**
+[Complete Workflow, Methods and Quality Control](docs/COMPLETE_WORKFLOW_METHODS_QC.md)
+
+This document explains the analytical decisions and supersedes
+the earlier interim bootstrap status.
+
 ## Current scientific status
 See the final results document. Maximum likelihood used 28 nonredundant taxa
 from 29 labeled proteomes. Branch supports are not all strong; formal bootstrap
