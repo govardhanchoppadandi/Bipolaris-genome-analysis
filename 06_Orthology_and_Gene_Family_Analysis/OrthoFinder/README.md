@@ -21,6 +21,136 @@ Figures are intentionally deferred for later R plotting.
 - `docs/Source_Inventory.tsv`, `docs/Skipped_Files_Review.tsv`: provenance and exclusions.
 - `SHA256SUMS`: package integrity manifest.
 
+
+## Alignment quality control
+
+The phylogenomic analysis retained 4,997 validated single-copy
+orthogroups. Existing alignments were recovered where membership and
+sequence validation passed, while missing alignments were generated
+using FAMSA. Alignments were trimmed using trimAl and independently
+validated before concatenation.
+
+| Parameter | Value |
+|---|---:|
+| Comparative proteomes | 29 |
+| Independently inferred taxa | 28 |
+| Concatenated orthogroups | 4,997 |
+| Effective amino-acid sites | 2,449,500 |
+| Unique site patterns | 128,796 |
+| Gaps | 3.09% |
+| Observed invariant sites | 88.70% |
+
+ND90Pr and ND90Pr.ref possessed identical sequences in the concatenated
+alignment. One representative was retained for independent phylogenetic
+inference. The 29-label display tree does not establish independent
+phylogenetic placement of the duplicate.
+
+## Substitution model selection
+
+Model selection was conducted using the integrated MOOSE procedure in
+RAxML-NG version 2.0.3.
+
+LG, WAG and JTT amino-acid substitution matrices were considered with
+alternative frequency and rate-heterogeneity configurations, including
+invariant sites, discrete gamma and FreeRate models with two to four
+rate categories.
+
+The initial candidate space contained 60 models. MOOSE heuristic
+screening resulted in evaluation of 15 distinct models using the
+preliminary reference topology.
+
+The Bayesian Information Criterion was used to rank candidate models:
+
+BIC = -2 ln(L) + k ln(n)
+
+where L is the optimized likelihood, k is the parameter count used
+by the criterion, and n is the sample size.
+
+Lower BIC values indicate a preferred balance between model fit and
+complexity within the evaluated candidate set.
+
+### Complete evaluated model ranking
+
+| Rank | Model | Log-likelihood | BIC | Delta BIC |
+|---:|---|---:|---:|---:|
+| 1 | WAG+FC+I+R3 | -10178595.638349 | 20358324.054072 | 0.000000 |
+| 2 | JTT+FC+I+R3 | -10198978.097004 | 20399088.971382 | 40764.917310 |
+| 3 | WAG+I+R3 | -10212066.232369 | 20424985.725619 | 66661.671547 |
+| 4 | JTT+I+R3 | -10216477.566286 | 20433808.393453 | 75484.339381 |
+| 5 | LG+FC+I+R3 | -10220511.991559 | 20442156.760494 | 83832.706422 |
+| 6 | LG+FC+I+R4 | -10220512.023877 | 20442186.247918 | 83862.193846 |
+| 7 | LG+FC+R4 | -10220925.222373 | 20442997.933516 | 84673.879444 |
+| 8 | LG+FC+I+R2 | -10222543.122934 | 20446189.600453 | 87865.546381 |
+| 9 | LG+FC+R3 | -10222539.604323 | 20446197.274627 | 87873.220555 |
+| 10 | LG+FC+R2 | -10227833.720427 | 20456756.084046 | 98432.029974 |
+| 11 | LG+FC+I+G4 | -10239757.001623 | 20480602.646438 | 122278.592366 |
+| 12 | LG+FC+I | -10253242.003919 | 20507557.939635 | 149233.885563 |
+| 13 | LG+FC+G4 | -10262841.872257 | 20526757.676310 | 168433.622238 |
+| 14 | LG+I+R3 | -10265326.095186 | 20531505.451252 | 173181.397180 |
+| 15 | LG+FC | -10393161.116318 | 20787381.453038 | 429057.398966 |
+
+
+### Justification for the selected model
+
+WAG+FC+I+R3 was retained because it produced the minimum BIC
+among the evaluated candidates.
+
+- WAG represents the selected empirical amino-acid substitution matrix.
+- FC uses amino-acid frequencies calculated from the alignment.
+- I estimates the proportion of invariant sites.
+- R3 accommodates across-site rate heterogeneity through three
+  FreeRate categories.
+
+The selected model had a BIC advantage of approximately 40,764.92
+over the next-ranked model, JTT+FC+I+R3.
+
+The selection was therefore based on statistical model comparison,
+rather than arbitrary use of a conventional substitution matrix.
+It does not establish that the model is biologically correct or
+optimal among all possible models.
+
+### Maximum-likelihood tree selection
+
+Four adaptive maximum-likelihood searches were conducted using
+WAG+FC+I+R3 and different starting trees.
+
+| Rank | Run | Final log-likelihood |
+|---:|---|---:|
+| 1 | Run04 | -10178480.327950 |
+| 2 | Run01 | -10178540.268613 |
+| 3 | Run02 | -10178836.970232 |
+| 4 | Run03 | -10179088.547233 |
+
+Run04 was selected because it returned the highest recorded likelihood.
+
+The full-data and separately QC-filtered phylogenetic trees had an
+unrooted Robinson-Foulds distance of zero, supporting robustness
+to the specific filtering comparison.
+
+### Branch support and independent validation
+
+- Conventional bootstrap: 1,000 validated replicate trees.
+- FBP: independently cross-validated.
+- TBE: independently calculated and confirmed using Booster.
+- SH-aLRT: 1,000 resamples.
+- EBG: additional predicted branch-support metric.
+- gCF: 4,872 validated gene trees, with 125 excluded loci.
+- Gene concordance: cross-validation completed for all 25 branches.
+
+The formal autoMRE bootstrap convergence criterion was not met
+after 1,000 replicates. Biological rooting remains unresolved.
+These limitations are retained explicitly.
+
+### Supporting evidence
+
+- [Detailed methodology and model-selection QC](historical_snapshot/docs/METHODS_QC_MODEL_SELECTION.md)
+- [Model-selection verification code](historical_snapshot/validation/verify_bipolaris_model_selection.py)
+- [Model and alignment checksums](docs/Verified_Input_Model_SHA256.tsv)
+- [MOOSE and ML analysis files](results/phylogenomics/model_and_ML/)
+- [Final phylogenomic results](results/phylogenomics/FinalVerified/)
+- [Booster validation](results/phylogenomics/BoosterQC/)
+- [Final scientific limitations](docs/FINAL_RESULTS_AND_LIMITATIONS.md)
+
 ## Current scientific status
 See the final results document. Maximum likelihood used 28 nonredundant taxa
 from 29 labeled proteomes. Branch supports are not all strong; formal bootstrap
