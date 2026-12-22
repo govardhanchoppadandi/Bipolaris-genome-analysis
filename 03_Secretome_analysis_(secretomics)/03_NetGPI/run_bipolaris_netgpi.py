@@ -11,7 +11,7 @@ from pathlib import Path
 from urllib.parse import urljoin, urlparse
 
 NETGPI_URL = "https://services.healthtech.dtu.dk/services/NetGPI-1.1/"
-MAX_WAIT_SECONDS = 3600
+MAX_WAIT_SECONDS = int(os.environ.get("NETGPI_MAX_WAIT_SECONDS", "0"))
 WAIT_INTERVAL = 10
 VALID = set("ACDEFGHIKLMNPQRSTVWYX")
 # NetGPI 1.1 published submission limits.
@@ -173,14 +173,14 @@ def download_summary(page, path):
 
 def wait_for_result(page, p):
     start = time.monotonic()
-    while time.monotonic() - start < MAX_WAIT_SECONDS:
+    while MAX_WAIT_SECONDS == 0 or time.monotonic() - start < MAX_WAIT_SECONDS:
         # Save job URL while pending so an interrupted batch can revisit it.
         if "jobid=" in page.url:
             p["url"].write_text(official_url(page.url) + "\n")
         if summary_link(page).count() and summary_link(page).is_visible():
             download_summary(page, p["pending"])
             return
-        print(f"Waiting: {int(time.monotonic()-start)}/{MAX_WAIT_SECONDS} sec")
+        print(f"Waiting: {int(time.monotonic()-start)} sec")
         page.wait_for_timeout(WAIT_INTERVAL * 1000)
     raise RuntimeError("NetGPI timed out; inspect saved job URL before any resubmission")
 
@@ -203,7 +203,7 @@ def submit_or_resume(page, input_fasta, p):
         if long_radio.count() and long_radio.is_checked():
             raise RuntimeError("LONG output selected")
         print("Submitting one NetGPI SHORT job:", input_fasta)
-        page.locator('input[type="submit"]').first.click()
+        page.locator('input[type="submit"]').first.click(timeout=120000, no_wait_after=True)
     wait_for_result(page, p)
 
 def main():

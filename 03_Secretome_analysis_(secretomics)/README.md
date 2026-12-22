@@ -301,7 +301,7 @@ MAX_FILES=1 python -u "$REPO/03_NetGPI/run_bipolaris_netgpi.py"
 MAX_FILES=0 python -u "$REPO/03_NetGPI/run_bipolaris_netgpi.py"
 ```
 
-The wrapper discovers 29 `NetGPI_input.faa` files and validates the recorded total of 27,769 proteins. It uploads one isolate, selects SHORT (not LONG), submits the job, polls every 10 seconds for up to 3,600 seconds, downloads the plain-text prediction summary, validates exact IDs and lengths, writes GPI and NonGPI FASTAs and updates a consolidated TSV. It checks the official server limits without attempting to split a dataset silently. Website selectors depend on the live interface.
+The wrapper discovers 29 `NetGPI_input.faa` files and validates the recorded total of 27,769 proteins. It uploads one isolate, selects SHORT (not LONG), submits the job, polls every 10 seconds without a fixed prediction waiting limit by default, downloads the plain-text prediction summary, validates exact IDs and lengths, writes GPI and NonGPI FASTAs and updates a consolidated TSV. It checks the official server limits without attempting to split a dataset silently. Website selectors depend on the live interface.
 
 ### Download bug and first-isolate recovery
 
@@ -375,3 +375,17 @@ git push origin main
 ```
 
 The scripts and documentation are ready to review; no GitHub push is performed by the scripts.
+
+
+### NetGPI timeout optimization
+
+- Unlimited prediction waiting by default.
+- Submission timeout increased to 120 seconds.
+- Automatic navigation waiting disabled.
+- Prediction status checked every 10 seconds.
+- Completed results are validated and skipped.
+- Optional finite waiting limit using NETGPI_MAX_WAIT_SECONDS.
+- Browser connection and download timeouts retained.
+
+These changes prevent premature termination of slow
+NetGPI prediction jobs while preserving resume functionality.
