@@ -9,7 +9,7 @@ This directory documents the local SignalP 6, DeepTMHMM v1.0 and NetGPI 1.1 work
 3. Predict the topology of these SP-positive proteins using the five DeepTMHMM models.
 4. Retain the SP and SP+TM classes separately and together for NetGPI. This keeps possible GPI-anchored proteins with a hydrophobic C-terminal region.
 5. Submit one isolate at a time to NetGPI 1.1 with SHORT output. Validate IDs and lengths, and save separate full-length GPI and non-GPI FASTA files.
-6. Future work: TargetP and DeepLoc (not run in this workflow). Further topology/location filtering is necessary before reporting a final soluble classical secretome.
+6. Downstream prediction using TargetP 2.0 and DeepLoc 2.1. Further topology/location filtering is necessary before reporting a final soluble classical secretome.
 
 ```text
 29 proteomes
@@ -23,7 +23,7 @@ DeepTMHMM v1.0 (5-model ensemble; original / locally optimized)
    │
 NetGPI input: 27,769 protein entries (29 FASTA files)
    ├── GPI candidate proteins
-   └── NonGPI candidate proteins → future TargetP / DeepLoc
+   └── NonGPI candidate proteins → TargetP / DeepLoc
 ```
 
 ### Observed results from the run
@@ -349,7 +349,7 @@ column -t -s $'\t' "/mnt/d/Bipolaris_genomes/NetGPI analysis/NetGPI_final_summar
 find "/mnt/d/Bipolaris_genomes/NetGPI analysis" -mindepth 2 -maxdepth 2 -name '*_nonGPI.faa' -type f | wc -l
 ```
 
-The `*_nonGPI.faa` files are candidates for future TargetP and DeepLoc. Non-GPI status does not exclude transmembrane helices: some retained SP+TM proteins can still contain TM regions. Apply the documented downstream topology and localization criteria before defining a final soluble secretome. Do not report future analyses as completed.
+The `*_nonGPI.faa` files are inputs for TargetP and DeepLoc. Non-GPI status does not exclude transmembrane helices: some retained SP+TM proteins can still contain TM regions. Apply the documented downstream topology and localization criteria before defining a final soluble secretome. Do not report future analyses as completed.
 
 ## 9. Reproducibility and implementation notes
 
@@ -389,3 +389,64 @@ The scripts and documentation are ready to review; no GitHub push is performed b
 
 These changes prevent premature termination of slow
 NetGPI prediction jobs while preserving resume functionality.
+
+
+
+<!-- DOWNSTREAM_SECRETOMICS_WORKFLOW -->
+
+## DeepLoc 2.1, TargetP 2.0 and EffectorP 3.0
+
+The secretomics workflow has been extended to localization,
+signal peptide confirmation and fungal effector prediction.
+
+### NetGPI completion
+
+| Analysis | Protein entries |
+|---|---:|
+| NetGPI input | 27,769 |
+| GPI-anchored | 2,650 |
+| Non-GPI | 25,119 |
+| Completed isolates | 29 |
+
+### DeepLoc and TargetP
+
+See [installation, standardization and execution instructions](04_TargetP_DeepLoc/README.md).
+
+DeepLoc uses the Fast ESM1b model on CPU.
+TargetP uses non-plant mode.
+The optimized DeepLoc wrapper provides four-thread execution,
+progress monitoring and cross-isolate prediction caching.
+
+| Bipsor_BRIP10943a test | Protein entries |
+|---|---:|
+| Non-GPI input | 888 |
+| DeepLoc extracellular | 785 |
+| TargetP SP | 884 |
+| Extracellular AND SP | 783 |
+
+Across all isolates, 25,119 protein entries corresponded
+to 5,922 unique preprocessed model input sequences,
+allowing potential reuse of 76.42 percent of predictions.
+
+The reconstructed local ESM1b checkpoint was operational,
+but its exact equivalence to the official checkpoint
+has not been independently established.
+
+### EffectorP 3.0 fungal mode
+
+See [EffectorP installation and batch instructions](05_EffectorP/README.md).
+
+The input is Extracellular_TargetP_SP_final.faa
+from each isolate.
+
+Predictions are separated into apoplastic-only,
+cytoplasmic-only, dual-localized and non-effectors.
+
+Both downstream workflows retain full-length protein sequences
+and preserve existing validated results.
+
+Final production counts will be reported after all 29
+isolates have completed and passed validation.
+
+No licensed software, model weights, prediction caches or
+protein datasets are distributed in this repository.

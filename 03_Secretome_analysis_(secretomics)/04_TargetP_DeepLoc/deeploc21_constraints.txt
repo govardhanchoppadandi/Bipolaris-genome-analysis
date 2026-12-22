@@ -1,0 +1,7 @@
+torch==1.13.1+cpu
+numpy==1.26.4
+transformers==4.40.2
+pytorch-lightning==1.9.5
+torchmetrics==0.11.4
+fair-esm==2.0.0
+onnxruntime==1.17.3
