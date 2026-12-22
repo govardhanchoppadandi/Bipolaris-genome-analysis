@@ -1,0 +1,30 @@
+# Licensed software/model weights and archives are never distributed.
+*.pt
+*.model
+*.pth
+*.zip
+*.tar.gz
+predict.py
+predict_original.py
+utils.py
+predict_optimized.py
+utils_optimized.py
+# Proteomes, results, URLs and local environment files.
+*.faa
+*.fasta
+*.fa
+*.gff3
+*.3line
+*.log
+*.done
+*NetGPI_job_url.txt
+*NetGPI_input.sha256
+*NetGPI_prediction_summary.txt
+NetGPI_download_pending*.txt
+NetGPI_debug.png
+*summary.tsv
+__pycache__/
+*.pyc
+.env
+secretome_environment.yml
+secretome_requirements.txt
