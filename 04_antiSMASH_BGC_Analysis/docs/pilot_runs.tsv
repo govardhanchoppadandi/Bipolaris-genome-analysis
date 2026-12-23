@@ -1,0 +1,3 @@
+Genome	Annotation	CPUs	Elapsed	Peak_RSS_KiB	Exit_status	Status
+Bipsor_BS112	AUGUSTUS	4	00:44:37.65	6460932	0	SUCCESS
+Bipsor_ND90Pr	NCBI	2	00:49:48.58	6614292	0	SUCCESS

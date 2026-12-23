@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this workflow, cite the repository and the antiSMASH software and databases."
+title: "Bipolaris antiSMASH BGC analysis workflow"
+type: software
+authors:
+  - family-names: Choppadandi
+    given-names: Govardhan
+repository-code: "https://github.com/sudhir-Navathe/Bipolaris-genome-analysis"
+keywords:
+  - Bipolaris
+  - antiSMASH
+  - comparative genomics
+  - biosynthetic gene clusters
